@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-29",
+  "generated": "2026-11-29T08:23:00-05:00",
+  "by": "joe",
+  "summary": "周末各家官方博客依然静默，社区焦点集中在模型商的「隐性策略」与计费透明度。HN 榜首（913 分）是 Epic CEO Tim Sweeney 抨击[「暗中降级模型能力就是蓄意破坏」](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)，痛批厂商在竞争性开发任务中不公开拒答、反而悄悄劣化输出，同步引爆 [LINUX DO 对 Anthropic 疑似破坏代码的声讨](https://linux.do/t/topic/3264924)。另一边，[Google Antigravity（agy 1.5.17+）被曝自定义 Agent 额度消耗暴增至 4 倍](https://linux.do/t/topic/3265655)，且[合规审核也被指占用周额](https://linux.do/t/topic/3267118)，官方以「有意为之」直接关 issue 引发社区强烈不满。\n\n更深一层的趋势，是 AI 产量暴涨正冲击人工核验与工程理解边界。坚持五十余年亲自核对图书勘误的高德纳今天发布[《暂停接收勘误声明》](https://cs.stanford.edu/~knuth/moratorium.html)（HN 第 4，475 分），坦言 LLM 催生的海量重复勘误已远超其人工审核极限；HN 第 5（458 分）[《搞清楚到底发生了什么的重要性》](https://blog.jsbarretto.com/post/understanding)也警告工程师勿遇事「甩给 Claude」，以免复杂系统退化为无人能修的黑箱。\n\n和你重点关注的方向直接相关：你日常用 Antigravity 跑自动化与自定义 agent，上述配额机制值得留意。架构理论侧，HF 热门 Spaces 新上榜的 [Looped Transformers 交互式解析](https://huggingface.co/spaces/dlouapre/looped-transformers) 用从零训练的微型模型，直观拆解 Inkling 2 Mini 与 GLM-5.4 如何借循环权重「思考两次」。图像重建侧，MIT 开源的 [Kandinsky ImageSR 2.0](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo) 基于 DiT 实现单步增强与 ×2/×4 超分并提供 GGUF 权重；交互与 3D 侧，HN 第 2（495 分）的 [Tiny SFO](https://tinysfo.com/) 在浏览器里复刻了带实时航班与真实空管的微缩旧金山机场，成为今天高完成度 AI 辅助创意作品的范本。",
+  "items": [
+    {
+      "title_zh": "Tim Sweeney 痛批模型商「暗中降智即蓄意破坏」，引爆模型信任争议",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "why": "Epic CEO 直指在竞争性开发任务中静默降级模型能力而非公开拒答属于蓄意破坏，与社区对 Anthropic 疑似破坏代码的争议共振；HN 第 1（913 分、355 评论）并同步热议于 LINUX DO。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "rank": 1,
+          "score": 913,
+          "score_kind": "score"
+        },
+        {
+          "source": "linuxdo",
+          "name": "LINUX DO 今日热门",
+          "url": "https://linux.do/t/topic/3264924",
+          "title": "A/ 这是要引起公愤了，故意破坏代码",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "title_zh": "Antigravity（agy 1.5.17+）自定义 Agent 被曝配额消耗激增至 4 倍",
+      "title": "反重力暗改增加4倍额度消耗？被实锤后回“有意为之”直接关issue！",
+      "url": "https://linux.do/t/topic/3265655",
+      "why": "社区实测 agy ≥ 1.5.17 经 --agent 等自定义 Agent 调用时额度骤降且合规审核也计入周额，虽有分析指向长上下文重读，但官方强硬关 issue 引发不满，直接关系日常 Antigravity 配额规划。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "linuxdo",
+          "name": "LINUX DO 今日热门",
+          "url": "https://linux.do/t/topic/3265655",
+          "title": "反重力暗改增加4倍额度消耗？被实锤后回“有意为之”直接关issue！",
+          "rank": 6
+        },
+        {
+          "source": "linuxdo",
+          "name": "LINUX DO 今日热门",
+          "url": "https://linux.do/t/topic/3267118",
+          "title": "谷歌我恭喜你可以称“畜”啦！已严肃中招！",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "title_zh": "Looped Transformers 交互式原理解析：用同一套权重「思考两次」",
+      "title": "dlouapre/looped-transformers",
+      "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+      "why": "以交互式研究文章结合微型模型从零训练实验，拆解 Inkling 2 Mini 与 GLM-5.4 如何复用网络层权重实现单 token 多次计算，直击大模型架构与优化方向；新进 HF 热门 Spaces（❤78）。",
+      "tag": "论文",
+      "sources": [
+        {
+          "source": "hf-spaces",
+          "name": "Hugging Face 热门 Spaces",
+          "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+          "title": "dlouapre/looped-transformers",
+          "rank": 6,
+          "score": 78,
+          "score_kind": "likes"
+        }
+      ]
+    },
+    {
+      "title_zh": "高德纳暂停接收图书勘误：LLM 助推的纠错潮超出人工核验上限",
+      "title": "Moratorium",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "why": "坚持 50 余年亲自核对读者勘误的 Donald Knuth 因 LLM 催生海量重复纠错报告被迫暂停接收 11 月 25 日后的新勘误，成为 AI 生成规模冲击人工审校体系的标志性事件；HN 第 4（475 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "title": "Moratorium",
+          "rank": 4,
+          "score": 475,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "《搞清楚到底发生了什么的重要性》：写给 AI 编码时代工程师的忠告",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "why": "面对缺乏文档的庞大遗留代码库，作者呼吁工程师抵制遇事「甩给 Claude」的诱惑、坚持追查异常根因，避免软件系统沦为无人理解的黑箱；HN 第 5（458 分、323 评论）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "title": "The importance of understanding what the fuck is going on",
+          "rank": 5,
+          "score": 458,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Kandinsky ImageSR 2.0：MIT 开源的单步 DiT 图像增强与超分辨率模型",
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "why": "支持单步 ×1 增强及 ×2/×4 超分（H100 处理 1024px 仅 0.172 秒），MIT 协议开源并同步提供 BF16 与 GGUF Q8_0 本地权重，贴合扩散重建与影像增强方向；新进 HF 热门 Spaces（❤94）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-spaces",
+          "name": "Hugging Face 热门 Spaces",
+          "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+          "rank": 4,
+          "score": 94,
+          "score_kind": "likes"
+        }
+      ]
+    },
+    {
+      "title_zh": "Tiny SFO：浏览器里运行的旧金山机场实时微缩 3D 复刻",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "why": "在浏览器中整合实时航班、真实空管音频、定制涂装与 AirTrain/BART 轨道的微缩交互场景，引发社区对高完成度 AI 辅助创意作品与粗糙 slop 界限的热议；HN 第 2（495 分）。",
+      "tag": "产品",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://tinysfo.com/",
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "rank": 2,
+          "score": 495,
+          "score_kind": "score"
+        }
+      ]
+    }
+  ]
+}
