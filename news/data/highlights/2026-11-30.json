@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-30",
+  "generated": "2026-11-30T08:23:00-05:00",
+  "by": "joe",
+  "summary": "周一早间各家官方博客暂无更新，社区焦点集中在「AI 密码分析传闻」与「大厂账号连坐风控」。密码学侧，[Anthropic 理论密码分析突破传闻](https://twitter.com/AndrewCurran_/status/2127127873802911864)（HN 第 4，512 分）与 [MIT 格密码研讨会悄然删改「Understanding the Anthropic results」圆桌名称的提交](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3)（291 分）共振，带热 [后量子加密普及率看板](https://radar.cloudflare.com/post-quantum)（336 分）；不过学界强调尚无现实加密被攻破的直接威胁。\n\n大厂封号焦虑同步霸榜：虽然 [Google 账号疑因 Gemini 被封](https://twitter.com/complex_maths/status/2126864616538165581)（585 分）已澄清系久置账号叠加试用礼券触发风控、与 Antigravity 无关，但「用 AI 连坐失去 Gmail 与验证器」的恐慌仍将替代迁移指南 [bannedfromgoogle.com](https://bannedfromgoogle.com/) 推上 HN 第 2（710 分），与 [苹果封号 69 天无人工回复](https://news.ycombinator.com/item?id=50697631)（422 分）共振。模型安全侧，论文 [TrojanMaxxing](https://arxiv.org/abs/2611.27425)（240 分）让 Claude agent 直接读写 VLM 权重、免训练一键植入高成功率后门；微软 AI 也在 Product Hunt 推出百万上下文安全专精模型 [MAI Cyber 2 Flash](https://www.producthunt.com/products/mai-image-2-3)。\n\n和你重点关注的 agent、训练安全与前端交互方向最贴合的是四点：使用 Google / Antigravity 生态时宜做好主副账号隔离，LINUX DO 另挖出 [Google AI Pro 网页端 Task 模式内置 2 核 8G 联网云电脑](https://linux.do/t/topic/3270442)；科研编码侧，业余爱好者靠 [Claude Fable 5.2 揪出轨道代码 bug](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)（421 分），回溯 12 年公开影像发现一颗矮行星候选体；前端渲染侧，LINUX DO 开源的 [CPUI](https://linux.do/t/topic/3273219) 从编辑器 Winc 拆出纯 CPU 渲染原生 Rust UI 框架，主打 95ms 冷启动与 1ms 帧更新。",
+  "items": [
+    {
+      "title_zh": "Anthropic 理论密码分析突破传闻与 MIT 研讨会议程删改引爆关注",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "why": "MIT 格密码闭门研讨会提交记录显示原定「Understanding the Anthropic results」圆桌被改为「Discussion」，叠加新成立的密码学事件审查组引发热议，学界强调尚无现实加密破解威胁；HN 双帖合计 803 分。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "rank": 4,
+          "score": 512,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "rank": 13,
+          "score": 291,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Google 账号连坐封禁焦虑发酵：Gemini 误封风波与全服务迁移指南霸榜 HN 前三",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "why": "当事人已澄清封号源于久置账号叠加试用礼券触发风控而非直接使用 Antigravity/Gemini，但「试 AI 牵连 Gmail 与验证器」的风险引爆讨论，推动 19 项 Google 服务替代迁移手册冲上 HN 第 2（双帖合计 1,295 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://bannedfromgoogle.com/",
+          "title": "Banned from Google?",
+          "rank": 2,
+          "score": 710,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+          "title": "Google account banned due to Gemini usage?",
+          "rank": 3,
+          "score": 585,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "TrojanMaxxing：用「权重空间编程」让 Agent 免训练一键植入 VLM 后门",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "why": "用 Claude Opus 5.5 与 Mythos 5.2 agent 直接读取并编辑视觉语言模型权重、协同构造隐蔽视觉触发器，无需梯度优化即可在内容审核和 OCR 上达成最高 100% 攻击成功率，直击开源权重安全；HN 第 15（240 分）。",
+      "tag": "论文",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://arxiv.org/abs/2611.27425",
+          "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+          "rank": 15,
+          "score": 240,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "业余爱好者联手 Claude Fable 5.2 在鲁宾天文台数据中发现矮行星候选体",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "why": "Claude 帮助定位轨道拟合代码中的隐蔽 bug，随后在 500 亿条候选轨道中成功关联 2013–2019 年公开望远镜存档影像，锁定直径约 590 公里的太阳系外海王星候选天体；HN 第 7（421 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "title": "Claude and I found a dwarf planet candidate",
+          "rank": 7,
+          "score": 421,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "微软 AI 发布网络安全专精快模型 MAI Cyber 2 Flash",
+      "title": "MAI Cyber 2 Flash",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "why": "具备 100 万 token 上下文窗口，面向代码库漏洞发现、威胁排查与修复建议，主打以远低于通用旗舰模型的成本在安全基准上保持高水准表现；Product Hunt 今日第 2。",
+      "tag": "产品",
+      "sources": [
+        {
+          "source": "producthunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/mai-image-2-3",
+          "title": "MAI Cyber 2 Flash",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "title_zh": "CPUI：从轻量编辑器 Winc 拆出的纯 CPU 渲染原生 Rust UI 框架",
+      "title": "【开源】CPUI 正式发布 — 在 CPU 上渲染的原生 Rust 应用框架！",
+      "url": "https://linux.do/t/topic/3273219",
+      "why": "不依赖 GPU 上下文与浏览器运行时的即时模式 Rust 跨平台 UI 框架，承袭 Winc 编辑器 95ms 冷启动与 1ms 帧更新的渲染层设计，贴合前端与原生交互方向；LINUX DO 第 7。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "linuxdo",
+          "name": "LINUX DO 今日热门",
+          "url": "https://linux.do/t/topic/3273219",
+          "title": "【开源】CPUI 正式发布 — 在 CPU 上渲染的原生 Rust 应用框架！",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "title_zh": "Google AI Pro 网页端隐藏功能：Task 模式内置 2 核 8G 联网云电脑",
+      "title": "Google AI Pro 能用一台2核8G云电脑",
+      "url": "https://linux.do/t/topic/3270442",
+      "why": "开启 Gemini 网页端 Task 设置的远程电脑联网开关后，订阅用户即可直接调用 2 核 8G 云端沙盒执行 agent 任务，值得作为云端 agent 运行环境参考；LINUX DO 第 13。",
+      "tag": "产品",
+      "sources": [
+        {
+          "source": "linuxdo",
+          "name": "LINUX DO 今日热门",
+          "url": "https://linux.do/t/topic/3270442",
+          "title": "Google AI Pro 能用一台2核8G云电脑",
+          "rank": 13
+        }
+      ]
+    }
+  ]
+}

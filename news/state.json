@@ -9,15 +9,15 @@
    "https://openai.com/index/introducing-shirudo",
    "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "https://openai.com/business/customer-stories/hebbia",
-   "https://openai.com/business/learn/deploying-daybreak-red",
    "https://openai.com/index/introducing-medchembench",
    "https://openai.com/index/perplexity-and-intelligence",
    "https://openai.com/index/combatting-adversarial-distillation",
-   "https://openai.com/business/learn/codex-security-plugin-demo",
+   "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+   "https://openai.com/business/customer-stories/hebbia",
    "https://openai.com/business/learn/pr-scans-demo",
-   "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
+   "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "https://openai.com/business/learn/deploying-daybreak-red",
+   "https://openai.com/business/learn/codex-security-plugin-demo"
   ],
   "last_new": "2026-11-25"
  },
@@ -44,12 +44,12 @@
    "https://claude.com/resources/articles/introducing-claude-ship",
    "https://claude.com/resources/articles/linked-billing-on-claude-platform",
    "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-   "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-   "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-   "https://claude.com/resources/articles/building-always-on-agents",
-   "https://claude.com/resources/articles/claude-meetings",
    "https://claude.com/resources/articles/claude-for-manufacturing",
-   "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work"
+   "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
+   "https://claude.com/resources/articles/claude-meetings",
+   "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+   "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+   "https://claude.com/resources/articles/building-always-on-agents"
   ],
   "last_new": "2026-11-25"
  },
@@ -88,66 +88,6 @@
  },
  "hn": {
   "streak": {
-   "50670757": [
-    "2026-11-28",
-    1
-   ],
-   "50668145": [
-    "2026-11-28",
-    1
-   ],
-   "50672565": [
-    "2026-11-28",
-    1
-   ],
-   "50674218": [
-    "2026-11-28",
-    1
-   ],
-   "50670855": [
-    "2026-11-28",
-    1
-   ],
-   "50667726": [
-    "2026-11-28",
-    1
-   ],
-   "50669765": [
-    "2026-11-28",
-    1
-   ],
-   "50676672": [
-    "2026-11-28",
-    1
-   ],
-   "50667989": [
-    "2026-11-28",
-    1
-   ],
-   "50669561": [
-    "2026-11-28",
-    1
-   ],
-   "50673688": [
-    "2026-11-28",
-    1
-   ],
-   "50674452": [
-    "2026-11-28",
-    1
-   ],
-   "50671301": [
-    "2026-11-28",
-    1
-   ],
-   "50673521": [
-    "2026-11-28",
-    1
-   ],
-   "50667744": [
-    "2026-11-28",
-    1
-   ],
    "50678901": [
     "2026-11-29",
     1
@@ -207,139 +147,139 @@
    "50678026": [
     "2026-11-29",
     1
+   ],
+   "50690685": [
+    "2026-11-30",
+    1
+   ],
+   "50693315": [
+    "2026-11-30",
+    1
+   ],
+   "50687973": [
+    "2026-11-30",
+    1
+   ],
+   "50691466": [
+    "2026-11-30",
+    1
+   ],
+   "50689816": [
+    "2026-11-30",
+    1
+   ],
+   "50697631": [
+    "2026-11-30",
+    1
+   ],
+   "50693649": [
+    "2026-11-30",
+    1
+   ],
+   "50689389": [
+    "2026-11-30",
+    1
+   ],
+   "50693569": [
+    "2026-11-30",
+    1
+   ],
+   "50695539": [
+    "2026-11-30",
+    1
+   ],
+   "50693701": [
+    "2026-11-30",
+    1
+   ],
+   "50690625": [
+    "2026-11-30",
+    1
+   ],
+   "50692564": [
+    "2026-11-30",
+    1
+   ],
+   "50690043": [
+    "2026-11-30",
+    1
+   ],
+   "50689903": [
+    "2026-11-30",
+    1
    ]
   },
-  "prev_run": "2026-11-28",
-  "last_run": "2026-11-29"
+  "prev_run": "2026-11-29",
+  "last_run": "2026-11-30"
  },
  "github-trending": {
   "streak": {
    "elementalsouls/Claude-BugHunter": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "obra/superpowers": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "HKUDS/CLI-Anything": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "jingyaogong/minimind": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "cursor/plugins": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "firecrawl/firecrawl": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "nginx/nginx": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "openvinotoolkit/openvino": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "cathrynlavery/diagram-design": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "mvanhorn/last30days-skill": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "google-labs-code/stitch-skills": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "mjmirza/app-store-compliance": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "Tracer-Cloud/opensre": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "toeverything/AFFiNE": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "XiaoYouChR/Ghost-Downloader-3": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ]
   },
-  "prev_run": "2026-11-28",
-  "last_run": "2026-11-29"
+  "prev_run": "2026-11-29",
+  "last_run": "2026-11-30"
  },
  "linuxdo": {
   "streak": {
-   "https://linux.do/t/topic/3259745": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3262685": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3261236": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3260567": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3260047": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3260251": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3259985": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3260646": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3260756": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3260698": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3262245": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3261681": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3262809": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3261422": [
-    "2026-11-28",
-    1
-   ],
-   "https://linux.do/t/topic/3262293": [
-    "2026-11-28",
-    1
-   ],
    "https://linux.do/t/topic/3264675": [
     "2026-11-29",
     1
@@ -399,141 +339,157 @@
    "https://linux.do/t/topic/3267118": [
     "2026-11-29",
     1
+   ],
+   "https://linux.do/t/topic/3269356": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3274197": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3274692": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3269740": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3270580": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3271100": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3273219": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3270756": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3271555": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3270261": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3271653": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3270568": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3270442": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3269444": [
+    "2026-11-30",
+    1
+   ],
+   "https://linux.do/t/topic/3271993": [
+    "2026-11-30",
+    1
    ]
   },
-  "prev_run": "2026-11-28",
-  "last_run": "2026-11-29"
+  "prev_run": "2026-11-29",
+  "last_run": "2026-11-30"
  },
  "hf-models": {
   "streak": {
    "thinkingmachines/Inkling-2-Mini": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "unsloth/Inkling-2-Mini-GGUF": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "inworld/voice-isolator": [
     "2026-11-29",
     8
    ],
    "AtomicChat/Inkling-2-Mini-Uncensored-GGUF": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "SulphurAI/Sulphur-3": [
-    "2026-11-29",
-    7
+    "2026-11-30",
+    8
    ],
    "prism-ml/Ternary-Bonsai-2.5-27B-GGUF": [
-    "2026-11-29",
-    5
+    "2026-11-30",
+    6
    ],
    "llamaindex/OCRia-nano-1": [
-    "2026-11-29",
-    5
+    "2026-11-30",
+    6
    ],
    "Lightricks/LTX-2.5": [
-    "2026-11-29",
-    4
+    "2026-11-30",
+    5
    ],
    "nvidia/Nemotron-Labs-Image-30B-A3B": [
-    "2026-11-29",
-    4
+    "2026-11-30",
+    5
    ],
    "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF": [
-    "2026-11-29",
-    2
+    "2026-11-30",
+    3
+   ],
+   "kandinskylab/Kandinsky-ImageSR-2.0": [
+    "2026-11-30",
+    1
    ]
   },
-  "prev_run": "2026-11-28",
-  "last_run": "2026-11-29"
+  "prev_run": "2026-11-29",
+  "last_run": "2026-11-30"
  },
  "hf-spaces": {
   "streak": {
-   "huggingface/moe-blogpost": [
-    "2026-11-28",
-    7
-   ],
    "JCisHERE/wan2-2-i2v-v3": [
-    "2026-11-29",
-    8
+    "2026-11-30",
+    9
    ],
    "MiniMaxAI/minimax-h3-image": [
-    "2026-11-29",
-    8
-   ],
-   "joelniklaus/harness-leaderboard": [
-    "2026-11-28",
-    2
-   ],
-   "waitinghere/Krea2T-Revamped": [
-    "2026-11-28",
-    7
+    "2026-11-30",
+    9
    ],
    "Lakonik/pi-H3": [
     "2026-11-29",
     8
    ],
    "kandinskylab/Kandinsky-ImageSR-2.0-Demo": [
-    "2026-11-29",
-    1
+    "2026-11-30",
+    2
    ],
    "waitinghere/MINIMAX-H3-Ref2VA-Revamped": [
-    "2026-11-29",
-    1
+    "2026-11-30",
+    2
    ],
    "dlouapre/looped-transformers": [
-    "2026-11-29",
+    "2026-11-30",
+    2
+   ],
+   "hugging-apps/bfs-best-face-swap": [
+    "2026-11-30",
     1
    ]
   },
-  "prev_run": "2026-11-28",
-  "last_run": "2026-11-29"
+  "prev_run": "2026-11-29",
+  "last_run": "2026-11-30"
  },
  "producthunt": {
   "streak": {
-   "https://www.producthunt.com/products/microsoft-decision-1-1": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/cognition-swe-2-1": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/bento-11": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/superrelay": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/gutcheck-2": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/deardarling": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/rankthesearch": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/overads-io": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/graypass": [
-    "2026-11-28",
-    1
-   ],
-   "https://www.producthunt.com/products/tano": [
-    "2026-11-28",
-    1
-   ],
    "https://www.producthunt.com/products/contentin": [
     "2026-11-29",
     1
@@ -573,9 +529,49 @@
    "https://www.producthunt.com/products/nextcloud": [
     "2026-11-29",
     1
+   ],
+   "https://www.producthunt.com/products/episode-2": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/mai-image-2-3": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/aeosome": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/nobody-knows-my-app-nykma": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/fastn-ai": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/trophy-1-0": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/adctrl": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/stackpulse-2": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/kogvio": [
+    "2026-11-30",
+    1
+   ],
+   "https://www.producthunt.com/products/velocity-cms": [
+    "2026-11-30",
+    1
    ]
   },
-  "prev_run": "2026-11-28",
-  "last_run": "2026-11-29"
+  "prev_run": "2026-11-29",
+  "last_run": "2026-11-30"
  }
 }
