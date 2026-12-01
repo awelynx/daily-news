@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-01",
+  "generated": "2026-12-01T08:24:00-05:00",
+  "by": "joe",
+  "summary": "昨天的 Anthropic 密码学传闻今天落地实锤：Anthropic 公开由内部研究模型发现的四篇格密码论文及 AI 编写的 Lean 4 形式化证明，核心为针对部分模格问题的[拟多项式时间量子算法](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)（HN 284 分）。[CIRG 初评](https://cirg.org/statements/1/)（HN 第 1，718 分）指出该算法开销达「星系级」，短期远未威胁现有 NIST 后量子标准，经典攻击亦无突破，但建议持续推进后量子迁移与算法多元化。\n\n前沿治理同步升温，两家巨头同日出牌：Dario Amodei 在[《We Must Pace the Frontier, Part 2》](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)（HN 第 4，535 分）呼吁立法设立强制风险评估、驻场独立审计员与完全递归自我改进（full RSI）速限；OpenAI 发文[《People must remain in control of the future》](https://openai.com/index/people-must-remain-in-control-of-the-future)，主张以困惑度与可监控性等能力阈值建立共享安全标准。同日，[Claude Mythos 5.2 登陆 AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)，向美国公共部门网络防御团队开放。\n\n开源与算力侧也在探索巨头之外的路线：去中心化训练项目 [CrowdGPT](https://www.crowdgpt.net/)（HN 第 5，512 分）号召用闲置消费级显卡众包训模型；[Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)（282 分）则在欧盟上线零数据留存的开源权重推理服务。\n\n和你核心关注的 agent 编排、扩散/flow 模型与前端设计最相关的是三条：Maarten Grootendorst 的[《Agent Harness 图解指南》](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)（HN 第 8，358 分）从源码拆解 Pi、OpenCode、Hermes 与 OpenClaw 的架构取舍；HF 新进的 [pi-H3](https://huggingface.co/spaces/Lakonik/pi-H3) 结合 pi-Flow V2 与无 VAE 解码器的 DWD 实现 2–4 步视频生成；百度开源的 [Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)（MIT 协议）仅凭 0.5B 激活参数即可把图像重绘为可编辑 SVG。",
+  "items": [
+    {
+      "title_zh": "Anthropic 公开格密码四篇论文及 Lean 4 形式化证明，CIRG 发布权威初评",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "why": "Anthropic 内部研究模型发现针对部分模格（Ring-/Module-LWE）的星系级拟多项式时间量子算法并附 AI 编写的 Lean 4 证明；CIRG 评估其短期不威胁现行 NIST 后量子标准、无经典攻击突破，但具重要渐近意义；HN 三帖合计 1,554 分。",
+      "tag": "论文",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://cirg.org/statements/1/",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "rank": 1,
+          "score": 718,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+          "rank": 12,
+          "score": 284,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "rank": 2,
+          "score": 552,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenAI 与 Dario Amodei 同日亮出前沿 AI 安全治理与监管主张",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "why": "OpenAI 提议围绕能力上限与可监控性阈值建立共享安全标准，Dario Amodei 则呼吁立法设立强制风险评估、驻场审计员与完全递归自我改进（full RSI）速限，两家头部实验室的治理路线正面交锋。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "title": "People must remain in control of the future"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "title": "We Must Pace the Frontier, Part 2",
+          "rank": 4,
+          "score": 535,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Agent Harness 图解指南：源码级拆解 Pi、OpenCode、Hermes 与 OpenClaw",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "why": "Maarten Grootendorst 用 30 余张定制图解从 TinyAgent 出发逐一剖析四款主流开源 agent 框架的架构差异（极简循环、共享服务端、技能回写记忆、多通道接入），直击多 agent 编排与编码助手方向；HN 第 8（358 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+          "title": "A Visual Guide to Agent Harnesses",
+          "rank": 8,
+          "score": 358,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Claude Mythos 5.2 进驻 AWS GovCloud，面向美国公共部门网络防御开放",
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "why": "Anthropic 网络安全旗舰模型 Claude Mythos 5.2（及 Opus 5.5、Sonnet 5.5）首次通过 Amazon Bedrock 登陆 AWS GovCloud 并支持 ITAR 工作负载，用于发现和修复跨服务隐蔽漏洞链。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "claude-blog",
+          "name": "Claude Blog",
+          "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+          "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud"
+        }
+      ]
+    },
+    {
+      "title_zh": "pi-H3：基于 pi-Flow V2 与 DWD 的 2–4 步无 VAE 解码器视频生成",
+      "title": "Lakonik/pi-H3",
+      "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+      "why": "结合 pi-Flow V2 少步生成与 DWD（扩散 Transformer 直接像素预测），彻底省去视频 VAE 解码器实现 2–4 步高质量视频生成，紧贴扩散与 flow 模型研究方向；新进 HF 热门 Spaces 第 5（❤237）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-spaces",
+          "name": "Hugging Face 热门 Spaces",
+          "url": "https://huggingface.co/spaces/Lakonik/pi-H3",
+          "title": "Lakonik/pi-H3",
+          "rank": 5,
+          "score": 237,
+          "score_kind": "likes"
+        }
+      ]
+    },
+    {
+      "title_zh": "百度开源 Unlimited-SVG：仅 0.5B 激活参数将任意图像重绘为可编辑 SVG",
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "why": "基于 DeepSeek-OCR 的 MIT 开源多模态模型，用 DeepEncoder 将 2048×2048 图像压缩至 1024 视觉 token，突破复杂 SVG 超长上下文瓶颈，兼顾开源模型发布与前端/交互设计；新进 HF 热门模型第 4（❤466）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "title": "baidu/Unlimited-SVG",
+          "rank": 4,
+          "score": 466,
+          "score_kind": "likes"
+        }
+      ]
+    },
+    {
+      "title_zh": "CrowdGPT：无需数据中心、用闲置消费级显卡众包协作训练开放模型",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "why": "支持 CUDA/ROCm/MPS/CPU 的单文件开源客户端从 HF 拉取公开数据块在本地训练并仅上传梯度更新，经节点交叉校验后汇总为完全开放权重，为大模型分布式训练提供新范式；HN 第 5（512 分）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.crowdgpt.net/",
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "rank": 5,
+          "score": 512,
+          "score_kind": "score"
+        }
+      ]
+    }
+  ]
+}
