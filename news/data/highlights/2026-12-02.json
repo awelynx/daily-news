@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02T08:23:30-05:00",
+  "by": "joe",
+  "summary": "今天最大的两件事，一是 **AWS re:Invent 的模型与云生态双发**，二是全球投资界巨擘**[沃伦·巴菲特以 96 岁高龄逝世](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)**（HN 榜首 1,946 分，同步引发 [LINUX DO 追思](https://linux.do/t/topic/3286297)）。AI 侧，亚马逊开源面向软件工程与长程 agent 的 1.1T 参数（55B 激活、1M 上下文）MoE 模型 **[Amazon Ergo](https://www.aboutamazon.com/amazon-ergo)**，横扫 [HF 热门模型第 1](https://huggingface.co/Amazon-FMR/Ergo)（❤1,164）、HN 第 2（1,576 分）与 [Product Hunt 第 3](https://www.producthunt.com/products/amazon-ergo)；同日 [OpenAI 与 AWS 扩大合作](https://openai.com/index/openai-aws-reinvent-2026)，把安全模型、Codex 与 Bedrock Managed Agents for OpenAI 公测送上云端。\n\n两条趋势同步凸显：一是推理底座向高吞吐与多算力演进，DeepSeek 今日开源承载 V4.1 Flash 线上流量的[昇腾生产级推理代码 DeepInfer](https://linux.do/t/topic/3282906)（98K 平均输入下首字 277ms、138 tok/s）；二是单家闭源 API 依赖风险发酵，一家 AI 客服创业公司披露[在黑五旺季遭 Anthropic 疑因反蒸馏误判突停 Opus 5.5](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/)（HN 第 7，481 分），给生产多模型容灾再敲警钟。\n\n和你核心关注的编码助手、训练理论与交互设计最贴近的是四条：Requesty 统计 30 天 Claude Code、OpenCode、Codex 与 Pi 流量发现，[Claude 5 分钟提示缓存让开发停顿吃掉 23.1% 账单](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)（HN 第 8，422 分），5–30 分钟间歇损失远高于 GPT 的 30 分钟缓存；Astral 推出 Rust 写的 Python 类型检查器 [ty 1.0](https://astral.sh/blog/ty-1.0)（HN 第 6，632 分），已成 OpenAI 默认检查器并提速 24 倍；苏剑林更新[《如何让GDN2更稳定一些？（二）》](https://kexue.fm/archives/12029)继续深挖架构数值稳定性；Simon Willison 撰文称[代码生成的 AI 插画比专用生图模型更可控易改](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)（HN 第 15，298 分），与昨日 Unlimited-SVG 形成呼应。",
+  "items": [
+    {
+      "title_zh": "Amazon Ergo：亚马逊开源 1.1T 参数 MoE 编码与 Agent 大模型",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "why": "亚马逊 FMR 在 re:Invent 发布 1.1T 总参、55B 激活、1M 上下文的开放权重 MoE 模型，主打软件工程与长程 agent（DeepSWE 74.2%、Terminal-Bench 4.0 46.2%，Bedrock 输出超 400 tok/s），同时登顶 HF 热门模型（❤1,164）、HN 第 2（1,576 分）与 Product Hunt 第 3。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "rank": 2,
+          "score": 1576,
+          "score_kind": "score"
+        },
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "title": "Amazon-FMR/Ergo",
+          "rank": 1,
+          "score": 1164,
+          "score_kind": "likes"
+        },
+        {
+          "source": "producthunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/amazon-ergo",
+          "title": "Amazon Ergo",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenAI 与 AWS 在 re:Invent 扩大合作：安全模型与 Managed Agents 登陆 Bedrock",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "why": "继 Anthropic 昨日入驻 AWS GovCloud 后，OpenAI 也携网络防御模型、Codex 与 Astra 深化 Bedrock 布局，并开放 Amazon Bedrock Managed Agents for OpenAI 公测，直指长上下文多步 agent 生产落地。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "title": "OpenAI and AWS expand partnership at re:Invent"
+        }
+      ]
+    },
+    {
+      "title_zh": "巴菲特逝世，享年 96 岁",
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "why": "价值投资界标志性人物沃伦·巴菲特辞世，登顶今日 HN（1,946 分、743 评论）并在 LINUX DO 引发金融与投资人群广泛追思。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "title": "Warren Buffett has died",
+          "rank": 1,
+          "score": 1946,
+          "score_kind": "score"
+        },
+        {
+          "source": "linuxdo",
+          "name": "LINUX DO 今日热门",
+          "url": "https://linux.do/t/topic/3286297",
+          "title": "巴菲特去世了，很难受，熟人平台不敢发在L站分享些感悟",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "title_zh": "Claude 5 分钟 vs GPT 30 分钟提示缓存实测：开发停顿吃掉 23.1% 编码账单",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "why": "基于 30 天 Claude Code、OpenCode、Codex 与 Pi 流量统计，5–30 分钟思考停顿让 Claude 额外损失 15.2% 账单（缓存重建总计占 23.1%），而 GPT 同区间仅 0.8%，对编码助手与多 agent 成本优化极有参考价值；HN 第 8（422 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "rank": 8,
+          "score": 422,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "ty 1.0 正式发布：Astral 用 Rust 打造的极速 Python 类型检查器与语言服务器",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "why": "uv 与 Ruff 团队宣布 1.0 可用于生产环境，已成 OpenAI 覆盖数百万行 Python 的默认类型检查器，中位提速 24 倍、峰值内存降 73%，能显著加快编码 agent 与 Python 量化/科研工程的反馈循环；HN 第 6（632 分）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "rank": 6,
+          "score": 632,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "DeepSeek 开源华为昇腾生产级推理代码 DeepInfer",
+      "title": "DeepSeek 又开源了",
+      "url": "https://linux.do/t/topic/3282906",
+      "why": "开源支撑 DeepSeek V4.1 Flash 线上大规模流量的昇腾推理全套源码（覆盖算子、通信、内存与调度优化），在 98K 平均输入下跑出 277ms P50 首字时延与 138 tok/s 单流输出，验证国产算力长上下文商用能力；LINUX DO 第 14。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "linuxdo",
+          "name": "LINUX DO 今日热门",
+          "url": "https://linux.do/t/topic/3282906",
+          "title": "DeepSeek 又开源了",
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "title_zh": "科学空间（苏剑林）：《如何让GDN2更稳定一些？（二）》",
+      "title": "如何让GDN2更稳定一些？（二）",
+      "url": "https://kexue.fm/archives/12029",
+      "why": "承接上篇指出的 GDN2 数值不稳定风险与充分条件简化思路，进一步推导并讨论更贴合目标的稳定性修正方案，直击大模型架构与优化理论方向。",
+      "tag": "论文",
+      "sources": [
+        {
+          "source": "kexue",
+          "name": "科学空间（苏剑林）",
+          "url": "https://kexue.fm/archives/12029",
+          "title": "如何让GDN2更稳定一些？（二）"
+        }
+      ]
+    }
+  ]
+}
