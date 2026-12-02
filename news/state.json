@@ -22,7 +22,10 @@
    "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
    "https://openai.com/index/introducing-medchembench"
   ],
-  "last_new": "2026-12-01"
+  "last_new": "2026-12-01",
+  "alerted": [
+   "https://openai.com/index/openai-aws-reinvent-2026"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -35,7 +38,8 @@
    "/news/expanding-partnership-gsa",
    "/news/donating-agent-skills-to-the-agentic-ai-foundation"
   ],
-  "last_new": "2026-11-22"
+  "last_new": "2026-11-22",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -56,7 +60,8 @@
    "https://claude.com/resources/articles/claude-tag-guide-for-startups",
    "https://claude.com/resources/articles/claude-meetings"
   ],
-  "last_new": "2026-12-01"
+  "last_new": "2026-12-01",
+  "alerted": []
  },
  "claude-dev": {
   "seen": [
@@ -70,7 +75,8 @@
    "/blog/claude-code-in-the-cloud/",
    "/blog/getting-started-with-claude-code-mods/"
   ],
-  "last_new": "2026-11-24"
+  "last_new": "2026-11-24",
+  "alerted": []
  },
  "kexue": {
   "seen": [
