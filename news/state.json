@@ -30,7 +30,10 @@
    "https://openai.com/business/customer-stories/clay-plugins-openai",
    "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
   ],
-  "last_new": "2026-12-03"
+  "last_new": "2026-12-03",
+  "alerted": [
+   "https://openai.com/business/customer-stories/intuit"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -45,7 +48,8 @@
    "/news/expanding-partnership-gsa",
    "/news/donating-agent-skills-to-the-agentic-ai-foundation"
   ],
-  "last_new": "2026-12-03"
+  "last_new": "2026-12-03",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -69,7 +73,8 @@
    "https://claude.com/resources/articles/claude-for-manufacturing",
    "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
   ],
-  "last_new": "2026-12-03"
+  "last_new": "2026-12-03",
+  "alerted": []
  },
  "claude-dev": {
   "seen": [
@@ -83,7 +88,8 @@
    "/blog/claude-code-in-the-cloud/",
    "/blog/getting-started-with-claude-code-mods/"
   ],
-  "last_new": "2026-11-24"
+  "last_new": "2026-11-24",
+  "alerted": []
  },
  "kexue": {
   "seen": [
