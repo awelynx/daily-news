@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-03",
+  "generated": "2026-12-03T08:25:00-05:00",
+  "by": "joe",
+  "summary": "今天最重磅的事件，是 AI 密码分析冲击升级为全行业应急响应：**[NSA 紧急呼吁立即迁移后量子密码（PQC）](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)**（HN 榜首 2,428 分），美方确认前沿 AI 公司披露了影响现行加密体系的新发现；[OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography)、[Anthropic](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)、苹果、谷歌等八大巨头联合背书加速落地 NIST 标准。密码学家 Filippo Valsorda [解读称](https://words.filippo.io/nsa-advisory/)（HN 第 2，993 分）256 位椭圆曲线（P-256、X25519）可能已显著削弱，而 ML-KEM/ML-DSA 仍稳健；WireGuard 作者随即启动[后量子 v2 研发](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)（HN 第 3，885 分），[OpenSSH 后量子文档](https://www.openssh.org/pq.html)亦上榜。\n\n产品侧迎来 **Agent 托管与主动化集中落地**：Anthropic 在 AWS re:Invent 上线 **[Claude Managed Agents for Amazon Bedrock 公测](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)**，由 AWS 托管长程运行环境、记忆与治理，并推出面向高合规与自营交易的本地化方案 **[AWS AI Factories](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)**；OpenAI 则将跨应用主动助理 **[dots 推向全球 ChatGPT Plus](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)** 并[打通 Salesforce 工作流](https://openai.com/index/expanding-our-salesforce-partnership)。\n\n两条趋势同步凸显：密码风波放大了内部模型的透明焦虑，Dwarkesh Patel 针对 Dario Amodei 冷静期提议呼吁[关闭内部与公开模型代差](https://www.dwarkesh.com/p/no-internal-external-gap)（HN 第 4，788 分），要求公开部署满 90 天才能用于递归自我改进；算力侧，[Nvidia 联手 SpaceX 发布太空级机架 Kyber Galaxy](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)（HN 1,423 评论），拟明年将缩小版 Vera Rubin 集群送入轨道。\n\n和你关注的 agent、开源模型与生医/工程方向最贴合的是：云端长程 agent 托管与私有化正加速标准化；IBM 开源 **[Granite Docling V2 2B](https://huggingface.co/ibm-granite/granite-docling-v2-2b)**（❤352），单次生成含表格与 LaTeX 公式的 DocLang 且支持 MLX 本地运行，利好科研与研报解析；Google 上线基于 Gemma 4 E4B 的单细胞扰动工作室 **[CellGemma](https://huggingface.co/spaces/google/cellgemma)**；社区侧 [Fish Audio S3 Pro 开放一月免费 API](https://linux.do/t/topic/3290280)（LINUX DO 第 1），且 [Antigravity 正式支持港澳](https://linux.do/t/topic/3290671)。",
+  "items": [
+    {
+      "title_zh": "NSA 紧急呼吁立即迁移后量子密码，八大巨头联合发声，WireGuard 启动 v2",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "why": "前沿 AI 公司向美政府披露影响现有加密体系的新发现后，NSA 敦促立即迁移至 NIST 后量子标准，八大科技巨头联合背书；密码学家解读 256 位椭圆曲线（P-256/X25519）可能已显著削弱，WireGuard 宣布开启后量子 v2 研发（HN 占五席合计 4,959 分）。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "rank": 1,
+          "score": 2428,
+          "score_kind": "score"
+        },
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "title": "Joint statement on transition to post-quantum cryptography"
+        },
+        {
+          "source": "anthropic",
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "title": "Joint statement on transition to post-quantum cryptography"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://words.filippo.io/nsa-advisory/",
+          "title": "What to Make of the NSA Advisory",
+          "rank": 2,
+          "score": 993,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "rank": 3,
+          "score": 885,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "rank": 8,
+          "score": 397,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.openssh.org/pq.html",
+          "title": "OpenSSH Post-Quantum Cryptography",
+          "rank": 14,
+          "score": 256,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Anthropic 在 AWS re:Invent 上线 Claude Managed Agents 公测与 AWS AI Factories 本地部署",
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "why": "继昨日 OpenAI 之后，Anthropic 也在 Bedrock 开放由 AWS 托管运行环境、记忆与 IAM/CloudTrail 治理的长程自主 agent 公测，并推出可在客户自有数据中心跑 Claude 的 AWS AI Factories，覆盖强合规、自营交易与主权场景。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "claude-blog",
+          "name": "Claude Blog",
+          "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+          "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview"
+        },
+        {
+          "source": "claude-blog",
+          "name": "Claude Blog",
+          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+          "title": "Run Claude on premises via AWS AI Factories"
+        },
+        {
+          "source": "claude-blog",
+          "name": "Claude Blog",
+          "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "title": "New ways to build with Claude on AWS"
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenAI 主动式个人 Agent「dots」向全球 ChatGPT Plus 开放，并拓展 Salesforce 工作流",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "why": "可跨应用持续跟进任务、主动发现账单/日程/代码问题并执行的主动式个人助理 dots 全面开放至全球 Plus（含欧洲经济区、英国与瑞士）及企业默认启用，并接入 Salesforce 销售与运营工作流，加速常驻 agent 普及。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "title": "Bringing dots to more people in ChatGPT"
+        },
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+        }
+      ]
+    },
+    {
+      "title_zh": "Dwarkesh Patel 呼吁消除内部与公开模型代差：未公开部署 90 天不得用于递归自我改进",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "why": "直指前日 Dario Amodei 的递归自我改进（RSI）冷静期方案，提出冷静期内模型必须对外公开部署至少 90 天，呼应 AI 秘密密码发现引发的透明度与权力集中焦虑；HN 第 4（788 分、509 评论）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "rank": 4,
+          "score": 788,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Nvidia 联手 SpaceX 发布太空级算力机架 Kyber Galaxy，拟明年发射轨道数据中心",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "why": "Nvidia 在 GTC DC 公布仅为地面版三分之一尺寸的 Vera Rubin NVL72 太空改型（72 颗 Rubin GPU + 32 颗 Vera CPU），借轨道太阳能绕开地面电力与审批瓶颈，拟明年随 SpaceX 入轨；HN 第 6（504 分、1,423 评论）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
+          "rank": 6,
+          "score": 504,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "IBM 开源 Granite Docling V2 2B：轻量多模态文档解析模型，原生支持 vLLM 与 MLX",
+      "title": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "why": "Apache 2.0 开源 2B 视觉语言模型，单次生成即可将页面转为记录版面、阅读顺序、合并表格、LaTeX 公式与图片描述的 DocLang 并导出 Markdown/JSON，支持 Apple MLX 本地推理，适合科研与投研文档解析；新进 HF 热门模型第 10（❤352）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+          "title": "ibm-granite/granite-docling-v2-2b",
+          "rank": 10,
+          "score": 352,
+          "score_kind": "likes"
+        }
+      ]
+    },
+    {
+      "title_zh": "Google 上线 CellGemma：基于 Gemma 4 E4B 的单细胞药物与 CRISPR 扰动预测工作室",
+      "title": "google/cellgemma",
+      "url": "https://huggingface.co/spaces/google/cellgemma",
+      "why": "Google 推出的 Apache 2.0 生物医学交互演示，以 Gemma 4 E4B 结合 ExpressionDecoder 预测小分子药物（A549）与 CRISPRi 基因敲低（K562）后的单细胞转录组变化，贴合生医 AI 方向；新进 HF 热门 Spaces 第 5（❤92）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-spaces",
+          "name": "Hugging Face 热门 Spaces",
+          "url": "https://huggingface.co/spaces/google/cellgemma",
+          "title": "google/cellgemma",
+          "rank": 5,
+          "score": 92,
+          "score_kind": "likes"
+        }
+      ]
+    }
+  ]
+}
