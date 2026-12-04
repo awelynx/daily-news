@@ -32,6 +32,8 @@
   ],
   "last_new": "2026-12-03",
   "alerted": [
+   "https://openai.com/index/how-we-measure-alignment",
+   "https://openai.com/business/customer-stories/pillsbury",
    "https://openai.com/business/customer-stories/intuit"
   ]
  },
@@ -74,7 +76,9 @@
    "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
   ],
   "last_new": "2026-12-03",
-  "alerted": []
+  "alerted": [
+   "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code"
+  ]
  },
  "claude-dev": {
   "seen": [

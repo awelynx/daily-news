@@ -1,0 +1,29 @@
+[
+ {
+  "id": "https://openai.com/index/how-we-measure-alignment",
+  "title": "How we measure alignment",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "note": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and whe",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-04T04:04:22-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/pillsbury",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "note": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-04T04:04:22-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+  "title": "Understanding the business value of Claude Code",
+  "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-04T04:04:22-05:00"
+ }
+]
