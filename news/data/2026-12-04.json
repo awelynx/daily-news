@@ -1,0 +1,721 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T09:53:32-05:00",
+ "feeds": [
+  {
+   "source": "openai",
+   "name": "OpenAI News",
+   "type": "feed",
+   "items": [
+    {
+     "id": "https://openai.com/index/how-we-measure-alignment",
+     "title": "How we measure alignment",
+     "url": "https://openai.com/index/how-we-measure-alignment",
+     "note": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and whe"
+    },
+    {
+     "id": "https://openai.com/business/customer-stories/intuit",
+     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+     "url": "https://openai.com/business/customer-stories/intuit",
+     "note": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+    },
+    {
+     "id": "https://openai.com/business/customer-stories/pillsbury",
+     "title": "Pillsbury is rethinking access to its collective legal knowledge",
+     "url": "https://openai.com/business/customer-stories/pillsbury",
+     "note": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+    }
+   ]
+  },
+  {
+   "source": "claude-blog",
+   "name": "Claude Blog",
+   "type": "feed",
+   "items": [
+    {
+     "id": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+     "title": "Understanding the business value of Claude Code",
+     "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "source": "kexue",
+   "name": "科学空间（苏剑林）",
+   "type": "feed",
+   "items": [
+    {
+     "id": "https://kexue.fm/archives/12036",
+     "title": "从子串到词：无监督分词的边界校准",
+     "url": "https://kexue.fm/archives/12036",
+     "note": "大家知道，BytePiece是笔者自行捣鼓的一个Tokenizer，其创新点之一是用上了笔者所提的训练算法。然而，这个“新”主要是指其他Tokenizer没用过，真要算日子的话，这个算法的提出时..."
+    }
+   ]
+  }
+ ],
+ "rankings": [
+  {
+   "source": "hn",
+   "name": "Hacker News 24 小时最高分",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "50749139",
+     "title": "Rex is now available to everyone",
+     "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+     "note": "965 points",
+     "discuss": {
+      "label": "337 评论",
+      "url": "https://news.ycombinator.com/item?id=50749139"
+     },
+     "score": 965,
+     "comments": 337,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50749376",
+     "title": "Prelude 9B open European model",
+     "url": "https://openeurollm.eu/blog/prelude-announcement",
+     "note": "934 points",
+     "discuss": {
+      "label": "252 评论",
+      "url": "https://news.ycombinator.com/item?id=50749376"
+     },
+     "score": 934,
+     "comments": 252,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50755448",
+     "title": "Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "note": "834 points",
+     "discuss": {
+      "label": "203 评论",
+      "url": "https://news.ycombinator.com/item?id=50755448"
+     },
+     "score": 834,
+     "comments": 203,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50748168",
+     "title": "How far behind are open-weight models?",
+     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+     "note": "739 points",
+     "discuss": {
+      "label": "583 评论",
+      "url": "https://news.ycombinator.com/item?id=50748168"
+     },
+     "score": 739,
+     "comments": 583,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50754860",
+     "title": "I quit big tech to build with AI",
+     "url": "https://drawsolve.com/blog/building-with-ai",
+     "note": "722 points",
+     "discuss": {
+      "label": "364 评论",
+      "url": "https://news.ycombinator.com/item?id=50754860"
+     },
+     "score": 722,
+     "comments": 364,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50747624",
+     "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "note": "537 points",
+     "discuss": {
+      "label": "182 评论",
+      "url": "https://news.ycombinator.com/item?id=50747624"
+     },
+     "score": 537,
+     "comments": 182,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50751083",
+     "title": "NixOS 26.11",
+     "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+     "note": "476 points",
+     "discuss": {
+      "label": "215 评论",
+      "url": "https://news.ycombinator.com/item?id=50751083"
+     },
+     "score": 476,
+     "comments": 215,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50750276",
+     "title": "Post-quantum key exchange in Tailscale v1.106",
+     "url": "https://tailscale.com/blog/pqc-key-exchange",
+     "note": "473 points",
+     "discuss": {
+      "label": "88 评论",
+      "url": "https://news.ycombinator.com/item?id=50750276"
+     },
+     "score": 473,
+     "comments": 88,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50748433",
+     "title": "Laravel for COBOL",
+     "url": "https://github.com/pihedy/laravel-cobol",
+     "note": "461 points",
+     "discuss": {
+      "label": "161 评论",
+      "url": "https://news.ycombinator.com/item?id=50748433"
+     },
+     "score": 461,
+     "comments": 161,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50756729",
+     "title": "Keeping HTTPS Connections Safe in Chrome",
+     "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+     "note": "386 points",
+     "discuss": {
+      "label": "207 评论",
+      "url": "https://news.ycombinator.com/item?id=50756729"
+     },
+     "score": 386,
+     "comments": 207,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50751970",
+     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "note": "369 points",
+     "discuss": {
+      "label": "90 评论",
+      "url": "https://news.ycombinator.com/item?id=50751970"
+     },
+     "score": 369,
+     "comments": 90,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50752861",
+     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+     "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+     "note": "337 points",
+     "discuss": {
+      "label": "247 评论",
+      "url": "https://news.ycombinator.com/item?id=50752861"
+     },
+     "score": 337,
+     "comments": 247,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50747415",
+     "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+     "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+     "note": "329 points",
+     "discuss": {
+      "label": "232 评论",
+      "url": "https://news.ycombinator.com/item?id=50747415"
+     },
+     "score": 329,
+     "comments": 232,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50756365",
+     "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+     "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+     "note": "314 points",
+     "discuss": {
+      "label": "277 评论",
+      "url": "https://news.ycombinator.com/item?id=50756365"
+     },
+     "score": 314,
+     "comments": 277,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "50757517",
+     "title": "Intellectual Debt After Generative AI",
+     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+     "note": "285 points",
+     "discuss": {
+      "label": "233 评论",
+      "url": "https://news.ycombinator.com/item?id=50757517"
+     },
+     "score": 285,
+     "comments": 233,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    }
+   ],
+   "fetched": "2026-12-04T09:53:32-05:00",
+   "history": true
+  },
+  {
+   "source": "github-trending",
+   "name": "GitHub Trending（今日）",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "mattpocock/skills",
+     "title": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "note": "Skills for Real Engineers. Straight from my .agents directory.  (Shell · +743⭐ 今日)",
+     "stars": 743,
+     "lang": "Shell",
+     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "bitcoin/bitcoin",
+     "title": "bitcoin/bitcoin",
+     "url": "https://github.com/bitcoin/bitcoin",
+     "note": "Bitcoin Core integration/staging tree  (C++ · +47⭐ 今日)",
+     "stars": 47,
+     "lang": "C++",
+     "desc": "Bitcoin Core integration/staging tree",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "thesysdev/openui",
+     "title": "thesysdev/openui",
+     "url": "https://github.com/thesysdev/openui",
+     "note": "The Open Standard for Generative UI  (TypeScript · +222⭐ 今日)",
+     "stars": 222,
+     "lang": "TypeScript",
+     "desc": "The Open Standard for Generative UI",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "andrewyng/openworker",
+     "title": "andrewyng/openworker",
+     "url": "https://github.com/andrewyng/openworker",
+     "note": "Python · +291⭐ 今日",
+     "stars": 291,
+     "lang": "Python",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "Universidade-Livre/ciencia-da-computacao",
+     "title": "Universidade-Livre/ciencia-da-computacao",
+     "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+     "note": "🎓 Um caminho para a educação autodidata em Ciência da Computação!  (+58⭐ 今日)",
+     "stars": 58,
+     "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "ravindu644/Droidspaces-OSS",
+     "title": "ravindu644/Droidspaces-OSS",
+     "url": "https://github.com/ravindu644/Droidspaces-OSS",
+     "note": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty  (Kotlin · +134⭐ 今日)",
+     "stars": 134,
+     "lang": "Kotlin",
+     "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "Infisical/infisical",
+     "title": "Infisical/infisical",
+     "url": "https://github.com/Infisical/infisical",
+     "note": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.  (TypeScript · +102⭐ 今日)",
+     "stars": 102,
+     "lang": "TypeScript",
+     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "cursor/plugins",
+     "title": "cursor/plugins",
+     "url": "https://github.com/cursor/plugins",
+     "note": "Cursor plugin specification and official plugins  (TypeScript · +279⭐ 今日)",
+     "stars": 279,
+     "lang": "TypeScript",
+     "desc": "Cursor plugin specification and official plugins",
+     "mark": "streak",
+     "streak": 13,
+     "firstSeen": "2026-11-22"
+    },
+    {
+     "id": "ChromeDevTools/chrome-devtools-mcp",
+     "title": "ChromeDevTools/chrome-devtools-mcp",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+     "note": "Chrome DevTools for coding agents  (TypeScript · +156⭐ 今日)",
+     "stars": 156,
+     "lang": "TypeScript",
+     "desc": "Chrome DevTools for coding agents",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "TauricResearch/TradingAgents",
+     "title": "TauricResearch/TradingAgents",
+     "url": "https://github.com/TauricResearch/TradingAgents",
+     "note": "TradingAgents: Towards Agentic Finance Research  (TypeScript · +212⭐ 今日)",
+     "stars": 212,
+     "lang": "TypeScript",
+     "desc": "TradingAgents: Towards Agentic Finance Research",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    }
+   ],
+   "fetched": "2026-12-04T09:53:32-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-models",
+   "name": "Hugging Face 热门模型",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "note": "image-text-to-text · ❤ 3340",
+     "likes": 3340,
+     "tag": "image-text-to-text",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "Amazon-FMR/Ergo",
+     "title": "Amazon-FMR/Ergo",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "note": "text-generation · ❤ 2144",
+     "likes": 2144,
+     "tag": "text-generation",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-02"
+    },
+    {
+     "id": "baidu/Unlimited-SVG",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "note": "image-text-to-text · ❤ 1720",
+     "likes": 1720,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-01"
+    },
+    {
+     "id": "unsloth/Qwen4-35B-A3B-GGUF",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "note": "image-text-to-text · ❤ 1038",
+     "likes": 1038,
+     "tag": "image-text-to-text",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "thinkingmachines/Inkling-2-Mini",
+     "title": "thinkingmachines/Inkling-2-Mini",
+     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+     "note": "image-text-to-text · ❤ 4095",
+     "likes": 4095,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 13,
+     "firstSeen": "2026-11-22"
+    },
+    {
+     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+     "note": "text-generation · ❤ 1196",
+     "likes": 1196,
+     "tag": "text-generation",
+     "mark": "streak",
+     "streak": 10,
+     "firstSeen": "2026-11-25"
+    },
+    {
+     "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+     "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+     "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+     "note": "image-to-image · ❤ 683",
+     "likes": 683,
+     "tag": "image-to-image",
+     "mark": "streak",
+     "streak": 5,
+     "firstSeen": "2026-11-30"
+    },
+    {
+     "id": "Lightricks/LTX-2.5",
+     "title": "Lightricks/LTX-2.5",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5",
+     "note": "image-to-video · ❤ 14006",
+     "likes": 14006,
+     "tag": "image-to-video",
+     "mark": "streak",
+     "streak": 9,
+     "firstSeen": "2026-11-26"
+    },
+    {
+     "id": "ibm-granite/granite-docling-v2-2b",
+     "title": "ibm-granite/granite-docling-v2-2b",
+     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+     "note": "image-text-to-text · ❤ 455",
+     "likes": 455,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-03"
+    },
+    {
+     "id": "google/cellgemma-e4b",
+     "title": "google/cellgemma-e4b",
+     "url": "https://huggingface.co/google/cellgemma-e4b",
+     "note": "text-generation · ❤ 460",
+     "likes": 460,
+     "tag": "text-generation",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    }
+   ],
+   "fetched": "2026-12-04T09:53:32-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-spaces",
+   "name": "Hugging Face 热门 Spaces",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "note": "gradio · ❤ 261",
+     "likes": 261,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-11-29"
+    },
+    {
+     "id": "dlouapre/looped-transformers",
+     "title": "dlouapre/looped-transformers",
+     "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+     "note": "docker · ❤ 159",
+     "likes": 159,
+     "tag": "docker",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-11-29"
+    },
+    {
+     "id": "baidu/Unlimited-SVG",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+     "note": "gradio · ❤ 109",
+     "likes": 109,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-02"
+    },
+    {
+     "id": "google/cellgemma",
+     "title": "google/cellgemma",
+     "url": "https://huggingface.co/spaces/google/cellgemma",
+     "note": "gradio · ❤ 115",
+     "likes": 115,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-03"
+    },
+    {
+     "id": "MiniMaxAI/minimax-h3-image",
+     "title": "MiniMaxAI/minimax-h3-image",
+     "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
+     "note": "gradio · ❤ 457",
+     "likes": 457,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 13,
+     "firstSeen": "2026-11-22"
+    },
+    {
+     "id": "hugging-apps/bfs-best-face-swap",
+     "title": "hugging-apps/bfs-best-face-swap",
+     "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+     "note": "gradio · ❤ 1078",
+     "likes": 1078,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 5,
+     "firstSeen": "2026-11-30"
+    }
+   ],
+   "fetched": "2026-12-04T09:53:32-05:00",
+   "history": true
+  },
+  {
+   "source": "producthunt",
+   "name": "Product Hunt",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "https://www.producthunt.com/products/pictory",
+     "title": "Pictory",
+     "url": "https://www.producthunt.com/products/pictory",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "https://www.producthunt.com/products/mikama-for-stripe",
+     "title": "Mikama for Stripe",
+     "url": "https://www.producthunt.com/products/mikama-for-stripe",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "https://www.producthunt.com/products/doodle-5",
+     "title": "Doodle 1.0 for Windows",
+     "url": "https://www.producthunt.com/products/doodle-5",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "https://www.producthunt.com/products/chrupio",
+     "title": "Chrupio",
+     "url": "https://www.producthunt.com/products/chrupio",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "https://www.producthunt.com/products/zeniscan",
+     "title": "Zeniscan",
+     "url": "https://www.producthunt.com/products/zeniscan",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "https://www.producthunt.com/products/qa-tech",
+     "title": "AI Mobile Testing",
+     "url": "https://www.producthunt.com/products/qa-tech",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "https://www.producthunt.com/products/mai-image-2-3",
+     "title": "MAI Transcribe 2.5",
+     "url": "https://www.producthunt.com/products/mai-image-2-3",
+     "note": "",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-03"
+    },
+    {
+     "id": "https://www.producthunt.com/products/laravel-framework",
+     "title": "Laravel Rust",
+     "url": "https://www.producthunt.com/products/laravel-framework",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "https://www.producthunt.com/products/soduwork",
+     "title": "SoduWork",
+     "url": "https://www.producthunt.com/products/soduwork",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "https://www.producthunt.com/products/stuck-hunt",
+     "title": "Stuck Hunt",
+     "url": "https://www.producthunt.com/products/stuck-hunt",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-04"
+    }
+   ],
+   "fetched": "2026-12-04T09:53:32-05:00",
+   "history": true
+  }
+ ],
+ "status": [
+  {
+   "source": "linuxdo",
+   "name": "LINUX DO 今日热门",
+   "kind": "error",
+   "message": "HTTP 403, curl 也失败（exit 56），可能是 IP 被拦"
+  }
+ ]
+}

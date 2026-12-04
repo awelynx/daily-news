@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-04",
+  "generated": "2026-12-04T09:56:00-05:00",
+  "by": "joe",
+  "summary": "今天最重磅的动态是**开源权重模型密集上新**：阿里开源 **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)**（HF 榜首 ❤3,340、HN 第 3），以线性与稀疏混合注意力在 3B 激活参数下实现原生 1M 上下文，强化长程 agent 与前端/3D 编程，[Unsloth 同步放出 GGUF 量化版](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)；**[MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)**（HN 第 6）公布 2.74T/66B 原生多模态 MoE 与 SSD 卸载 KV cache 技术报告；欧洲 OpenEuroLLM 推出全栈 Apache 2.0 的 **[Prelude 9B](https://openeurollm.eu/blog/prelude-announcement)**（HN 第 2）。\n\n昨日 NSA 预警迅速落地基础设施：**[Chrome 定档 2027 年 3 月 15 日起停信 ECDSA P-256 CA](https://blog.google/security/keeping-https-connections-safe-in-chrome/)**（HN 第 10），**[Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)**（HN 第 8）上线后量子混合握手。趋势上，Sebastian Raschka [量化测算](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html)（HN 第 4，583 评论）领先开源模型落后闭源前沿约 3–6 个月；本地推理亦现突破，[单张 RTX 4090 配主机内存无损跑出 748B DeepSeek-V4.1-Flash](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)（78.76 tok/s）；OpenAI 则发文探讨[静态评测、线上监控与对抗审计的边界](https://openai.com/index/how-we-measure-alignment)。\n\n与你关注的 **agent 生态、训练理论、投研与前端**直接相关的是：GitHub 今日热榜被 agent 工程工具占据——[mattpocock/skills](https://github.com/mattpocock/skills)（+743⭐ 榜首）提供面向 Claude Code 与 Codex 的可组合工程 skills，吴恩达开源支持权限审批的桌面端与 Harness SDK **[OpenWorker](https://github.com/andrewyng/openworker)**（+291⭐），生成式 UI 标准 [OpenUI](https://github.com/thesysdev/openui)、[chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) 与金融投研代理 [TradingAgents](https://github.com/TauricResearch/TradingAgents) 同日上榜。此外，苏剑林更新[《从子串到词：无监督分词的边界校准》](https://kexue.fm/archives/12036)，深挖 BytePiece 分词理论；终端复用器 [Rex](https://www.superlogical.com/updates/rex-available-to-everyone)（HN 第 1）也结束公测全面开放。",
+  "items": [
+    {
+      "title_zh": "阿里开源 Qwen4-35B-A3B：3B 激活参数、原生 1M 上下文，Unsloth 同步推 GGUF",
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "why": "Apache 2.0 开源多模态 MoE（35B 总参/3B 激活 + 20B n-gram embedding），采用 Gated DeltaNet 与稀疏注意力混合架构支持原生 1M 上下文，主打长程 agent 与前端/3D 创意编程；横扫 HF 榜首（❤3,340）、HN 第 3（834 分）及 Unsloth GGUF 第 4。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "rank": 1,
+          "score": 3340,
+          "score_kind": "likes"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "title": "Qwen4-35B-A3B",
+          "rank": 3,
+          "score": 834,
+          "score_kind": "score"
+        },
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+          "title": "unsloth/Qwen4-35B-A3B-GGUF",
+          "rank": 4,
+          "score": 1038,
+          "score_kind": "likes"
+        }
+      ]
+    },
+    {
+      "title_zh": "MiniMax-M4 公布技术报告：2.74T 原生多模态 MoE，支持 SSD 卸载 KV Cache",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "why": "2.74T 总参、66B 激活、1M 上下文的开放权重多模态模型（权重即将释出），通过 MSA2 与 MFlashKV 实现 KV cache 无损卸载至 SSD，并以多集群并行 RL 与多教师在线蒸馏强化长程编码与 agent 能力；HN 第 6（537 分）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "rank": 6,
+          "score": 537,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "后量子迁移进入实质落地：Chrome 定档明年 3 月停信 P-256 CA，Tailscale 上线混合握手",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "why": "承接昨日 NSA 紧急预警，Chrome 宣布拟于 2027 年 3 月 15 日起对链向 ECDSA P-256 CA 的网站全页拦截，Tailscale v1.106 同步上线后量子混合密钥交换抵御“先截获后解密”；HN 合计 859 分。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "rank": 10,
+          "score": 386,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "rank": 8,
+          "score": 473,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Sebastian Raschka 测算：开源权重模型究竟落后闭源前沿多远？",
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "why": "基于 Artificial Analysis Progress Index v1 追踪两年多滞后期：截至 12 月 3 日，全球开源第一 Kimi K3.1 Pro 落后闭源前沿约 3 个月（发布时 64 天），美国开源第一 Amazon Ergo 落后约 6 个月；HN 第 4（739 分、583 评论）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "title": "How far behind are open-weight models?",
+          "rank": 4,
+          "score": 739,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "mattpocock/skills 登顶 GitHub Trending：面向工程实战的可组合 Agent Skills",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "why": "反重型黑盒流程、主张轻量可组合的工程 skills 集合，原生支持以插件形式接入 Claude Code、Codex、Copilot 与 Gemini CLI，直击编码助手与 skills 工作流方向；今日 GitHub Trending 第 1（+743⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/mattpocock/skills",
+          "title": "mattpocock/skills",
+          "rank": 1,
+          "score": 743,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "吴恩达开源 OpenWorker：支持本地/云端模型与权限审批的 Agent 桌面端与 Harness SDK",
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "why": "将面向日常研究、写作与代码审查的桌面应用和用于自建 agentic 应用的 Harness SDK 打包开源，支持自由接入云端或本地模型及细粒度人工审批权限；今日 GitHub Trending 第 4（+291⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/andrewyng/openworker",
+          "title": "andrewyng/openworker",
+          "rank": 4,
+          "score": 291,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "科学空间（苏剑林）：《从子串到词：无监督分词的边界校准》",
+      "title": "从子串到词：无监督分词的边界校准",
+      "url": "https://kexue.fm/archives/12036",
+      "why": "苏剑林围绕自研 BytePiece 分词器的无监督训练算法，进一步探讨从子串到词的边界校准机制，契合大模型基础组件与训练优化理论方向。",
+      "tag": "论文",
+      "sources": [
+        {
+          "source": "kexue",
+          "name": "科学空间（苏剑林）",
+          "url": "https://kexue.fm/archives/12036",
+          "title": "从子串到词：无监督分词的边界校准"
+        }
+      ]
+    }
+  ]
+}
