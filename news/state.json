@@ -33,7 +33,10 @@
    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
    "https://openai.com/business/learn/deploying-daybreak-red"
   ],
-  "last_new": "2026-12-04"
+  "last_new": "2026-12-04",
+  "alerted": [
+   "https://openai.com/index/expanding-ai-access-california-government"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -48,7 +51,8 @@
    "/news/donating-agent-skills-to-the-agentic-ai-foundation",
    "/news/expanding-partnership-gsa"
   ],
-  "last_new": "2026-12-03"
+  "last_new": "2026-12-03",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -73,7 +77,8 @@
    "https://claude.com/resources/articles/claude-meetings",
    "https://claude.com/resources/articles/j-crew-style-advisor-with-claude"
   ],
-  "last_new": "2026-12-04"
+  "last_new": "2026-12-04",
+  "alerted": []
  },
  "claude-dev": {
   "seen": [
@@ -87,7 +92,8 @@
    "/blog/claude-code-in-the-cloud/",
    "/blog/getting-started-with-claude-code-mods/"
   ],
-  "last_new": "2026-11-24"
+  "last_new": "2026-11-24",
+  "alerted": []
  },
  "kexue": {
   "seen": [

@@ -25,5 +25,14 @@
   "source": "claude-blog",
   "name": "Claude Blog",
   "time": "2026-12-04T04:04:22-05:00"
+ },
+ {
+  "id": "https://openai.com/index/expanding-ai-access-california-government",
+  "title": "Expanding AI access for California’s public servants",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "note": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-04T16:19:10-05:00"
  }
 ]
