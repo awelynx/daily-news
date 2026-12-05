@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-05",
+  "generated": "2026-12-05T08:24:00-05:00",
+  "by": "joe",
+  "summary": "今天最值得关注的两件事，一是 **ECC P-256 加密危机出现新佐证**，二是 **主动式 Agent 首次在无指令下刷新数学纪录**。Bruce Schneier [援引可靠信源称 P-256 已被攻破](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)（密码学意义上的强度削弱，OpenAI 据悉已叫停内部密码学研究），HN 榜首（929 分）追问 [AI 是否重现了 NSA 自 2015 年便掌握的弱点](https://an.dywa.ng/ecc.html)，社区同步给出 [SSH/PGP 密钥升级指南](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)。另一边，[OpenAI dot 在仅被要求跟踪资讯的情况下](https://echo.ls/dots-cwc/)（HN 第 2，672 分），自发调用云端算力搜索 29 秒，独立构造并验证常重码新下界 `A(32,12,15) ≥ 633`。\n\n行业情绪同步降温：《卫报》称 [OpenAI 11 月年化营收停在 500 亿美元、低于 Q4 预期近两成](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off)，触发韩国 Kospi 跌 5.2%、日经跌 2.7%，给 AI 投研主线再添波动。安全与成本治理亦受拷问：[Claude 被指仍中招已标记修复的旧越狱](https://spectrum.ieee.org/anthropic-ipo-security)，另有开发者因 [GCP 告警延迟 10 小时背上 7.6 万美元 AI 账单](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/)（HN 第 3）。\n\n与你关注的 **编码 Agent、本地模型/扩散模型与前端设计**最贴近的是 GitHub 热榜：跨平台推理引擎 **[Strata](https://github.com/Niko1221/Strata)**（+787⭐）火速提供 16GB Mac 可跑的 Qwen4 压缩包；**[oMLX](https://github.com/jundot/omlx)** 为 Apple Silicon 带来内存+SSD 分级 KV 缓存，直击 Claude Code 本地长上下文痛点；**[Unsloth 桌面端](https://github.com/unslothai/unsloth)** 支持本地运行与训练 Qwen4、MLX 及 FLUX 扩散模型；**[awesome-design-md](https://github.com/VoltAgent/awesome-design-md)**（+687⭐）整理 134 套品牌 `DESIGN.md` 规范，助编码 Agent 生成一致 UI。另有纯 Rust 版 Pandoc **[Weavon](https://github.com/weavon/weavon)**，自带免 TeX PDF 与 RAG 分块。",
+  "items": [
+    {
+      "title_zh": "ECC P-256 危机发酵：Schneier 称可靠信源指 P-256 已被攻破，SSH/PGP 迁移指南出炉",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "why": "继前两日 NSA 预警与浏览器/VPN 跟进后，Bruce Schneier 援引可靠信源称 ECC P-256 在密码学意义上已被攻破且 OpenAI 叫停内部密码学研究，HN 榜首复盘 NSA 2015 年弃用 P-256 的线索，社区同步给出 SSH/PGP 256 位曲线密钥排查与升级方案（HN 合计 1,699 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://an.dywa.ng/ecc.html",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "rank": 1,
+          "score": 929,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+          "title": "I just heard from a reliable source that ECC P-256 was broken",
+          "rank": 7,
+          "score": 473,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+          "rank": 14,
+          "score": 297,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenAI 主动式 Agent「dot」未经提示自主刷新组合数学常重码纪录",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "why": "用户仅让 dot 跟踪常重码资讯，dot 发现两日前的新种子后未获指令便在云端 JS 环境运行约 29 秒搜索，独立构造并验证新下界 A(32,12,15) ≥ 633（刷新 Brouwer 表的 630），直观展示了常驻主动式 Agent 的自主行动边界；HN 第 2（672 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://echo.ls/dots-cwc/",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "rank": 2,
+          "score": 672,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenAI 营收未达 Q4 内部预期，引发亚洲及全球科技股抛售",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "why": "《卫报》援引报道称 OpenAI 11 月底年化营收约 500 亿美元、与两个月前基本持平且低于 Q4 内部预期近两成，引发市场对 AI 增长放缓的担忧并带跌韩国 Kospi（-5.2%）与日经（-2.7%），贴合 AI 投研与宏观跟踪方向；HN 第 15（263 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+          "rank": 15,
+          "score": 263,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Strata：消费级硬件一键运行大模型推理引擎，已适配 Qwen4-35B-A3B",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "why": "MIT 开源跨平台本地推理引擎（支持 Windows/Linux/Mac 及 Intel/AMD/Nvidia/Apple 硬件），已提供 11.49GB 起、可在 12GB 显存或 16GB Mac 启动的 Qwen4-35B-A3B 压缩包并可接入编码工具；今日 GitHub Trending 第 6（+787⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/Niko1221/Strata",
+          "title": "Niko1221/Strata",
+          "rank": 6,
+          "score": 787,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "oMLX：Apple Silicon 菜单栏推理服务，以 SSD 分级 KV 缓存助力本地编码 Agent",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "why": "专为 Mac 打造的 Apache 2.0 MLX 推理服务器，支持连续批处理与内存+SSD 冷热分级 KV 缓存持久化，跨请求复用历史上下文，专门解决 Claude Code 等编码助手接入本地模型的长上下文重算痛点；今日 GitHub Trending 第 2（+75⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/jundot/omlx",
+          "title": "jundot/omlx",
+          "rank": 2,
+          "score": 75,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "awesome-design-md：134 套知名品牌 DESIGN.md 集合，让编码 Agent 生成一致 UI",
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "why": "提炼 134 个知名品牌设计系统的 tokens、版式与交互规则为纯文本 DESIGN.md，放入项目目录即可引导编码 Agent 稳定输出视觉一致的界面，直击 AI 编码与前端交互设计交汇点；今日 GitHub Trending 第 13（+687⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "title": "VoltAgent/awesome-design-md",
+          "rank": 13,
+          "score": 687,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "Unsloth 桌面端：一站式本地运行与微调大模型及扩散模型",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "why": "推出覆盖 macOS/Windows/Linux 的原生本地 UI，支持基于 GGUF 与 MLX 运行及微调 Qwen4、DeepSeek-V4.1、Gemma 4 与 FLUX 等扩散模型，同时契合开源大模型训练与扩散模型方向；今日 GitHub Trending 第 3（+175⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/unslothai/unsloth",
+          "title": "unslothai/unsloth",
+          "rank": 3,
+          "score": 175,
+          "score_kind": "stars"
+        }
+      ]
+    }
+  ]
+}
