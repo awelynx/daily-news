@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-06",
+  "generated": "2026-12-06T08:23:30-05:00",
+  "by": "joe",
+  "summary": "今天最重磅的进展，是 **OpenAI 与 Anthropic 联合证实模型发现加密弱点**：两家在 [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography) 与 [OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography) 同步发声（HN 榜首 1,153 分），确认测试未发布模型时各自独立发现了互联网现行加密的底层数学弱点（不影响 NIST 后量子标准），已将自有系统迁移提前至 2027 年上半年并收紧模型管控。社区讨论指向椭圆曲线强度受损——[传闻称 N 位 ECC 或由 N/2 降至 N/3](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)、[P-256 恐不再稳妥](https://www.int08h.com/post/how-cooked-are-your-keys/)；基础设施火速跟进，[OpenSSH 合入复合后量子签名 ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)。\n\n行业层面有两条趋势值得留意：一是**语音 AI 的云端降价与本地化齐头并进**，微软推出 [MAI Transcribe 2.5](https://microsoft.ai/news/mai-transcribe-2-5/)（HN 第 9），6 秒转写 1 小时音频仅需 $0.10 并支持 65 种语言与万级词表；开源项目 [VoiceStudio](https://github.com/debpalash/VoiceStudio)（+756⭐）则提供支持 646 种语言与 MCP 的纯本地 ElevenLabs 替代方案。二是前沿实验室治理持续受审，[质疑 Anthropic 背离初心的长文](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)登上 HN 第 4（243 评论）。\n\n和你最关注的 **编码 Agent、Skills、记忆架构与前端设计**直接相关的有四项：Mistral 推出面向大型代码库的编码与长程 Agent 平台 **[Mistral Vibe](https://mistral.ai/products/vibe/)**（HN 第 2），覆盖终端、VS Code 与异步 PR；**[Agent 记忆的「苦涩教训」](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)**（HN 第 3）实测证明，让 Agent 直接用 SQL 检索原始事件日志，在成本与准确率上全面击败 Mem0 等专用框架并随模型变强持续扩展；GitHub 飙升 +2,810⭐ 的 **[icm-architect](https://github.com/RinDig/icm-architect)** 用 `SKILL.md` 将目录结构化为 Agent 编排架构，原生适配 Claude Code 与 Codex；交互设计侧可关注面向工业仪表盘的开源标准 **[OpenBridge](https://www.openbridge.no)**（HN 第 5）。",
+  "items": [
+    {
+      "title_zh": "OpenAI 与 Anthropic 联合声明确认未发布模型发现现行加密弱点，OpenSSH 合入复合后量子签名",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "why": "两家首次官方确认在测试未发布模型时各自独立发现互联网加密的底层数学弱点（不影响 NIST 后量子标准），将自有迁移提前至 2027 年上半年；社区传闻聚焦 N 位 ECC 安全度或降至 N/3，OpenSSH 同步合入复合签名 ML-DSA 87 / ECDSA p384（HN 合计 1,990 分）。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "anthropic",
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+        },
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "rank": 1,
+          "score": 1153,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+          "title": "Yes, P-256 is probably cooked",
+          "rank": 6,
+          "score": 355,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "rank": 10,
+          "score": 256,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+          "title": "Cryptography rumors are getting more specific",
+          "rank": 13,
+          "score": 226,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Mistral Vibe：面向大型代码库的编码与长程任务 Agent 平台",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "why": "Mistral 将 Le Chat 升级为搭载 Mistral Large 4 的编码与长程 Agent 平台，覆盖终端、VS Code、Web 与 Slack，支持异步写测试、开 PR、定时工作流及企业私有化部署，直击编码助手核心赛道；HN 第 2（437 分）。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://mistral.ai/products/vibe/",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "rank": 2,
+          "score": 437,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Agent 记忆的「苦涩教训」：用 SQL 直接检索原始事件日志击败专用记忆框架",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "why": "实测表明放弃写入期有损摘要、让 Agent 直接在不可变事件日志上执行 SQL 与 FTS5 搜索，在 DolphinBench 上以 $4.73 拿到 85.7%（Mem0 为 70.7%/$96.21），领跑 LongMemEval V1 与 10M token 的 BEAM 评测且随模型变强单调提升；HN 第 3（391 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "title": "The bitter lesson for agent memory",
+          "rank": 3,
+          "score": 391,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "icm-architect：以目录结构替代编排代码的开源 Agent Skill",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "why": "采用开放 Agent Skills（SKILL.md）格式，原生兼容 Claude Code、Codex 与 Gemini CLI，按 ICM 方法论用编号目录与 Markdown 承载流程顺序、上下文边界与状态，支持新建或重构工作区；今日 GitHub Trending 暴涨 +2,810⭐（全场第一）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/RinDig/icm-architect",
+          "title": "RinDig/icm-architect",
+          "rank": 8,
+          "score": 2810,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "微软发布 MAI Transcribe 2.5：65 种语言、6 秒转写 1 小时音频，定价 $0.10/小时",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "why": "微软 AI 推出新一代语音转写与说话人分离模型，支持多达 10,000 个专业词表与 65 种语言，处理 1 小时音频不到 6 秒且费用仅 $0.10/小时，大幅刷新商用 ASR 性价比；HN 第 9（282 分）。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "rank": 9,
+          "score": 282,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "VoiceStudio：全本地运行、支持 646 种语言的开源 ElevenLabs 替代品",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "why": "默认基于 OmniVoice 并兼容数十种本地语音引擎，集成声音克隆、音色设计、视频配音、本地听写转写与有声书批量制作，同时暴露本地 API 与 MCP 接口便于接入 Agent 工作流；新进 GitHub Trending 第 7（+756⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "title": "debpalash/VoiceStudio",
+          "rank": 7,
+          "score": 756,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenBridge：面向工业与海事高危场景的开源 UI 设计系统标准",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "why": "由挪威与欧盟长期资助演进的开源人机界面设计规范，提供完整 Figma 工具包、Web Components 组件库与高辨识度图标体系，对高信息密度仪表盘与复杂前端交互设计颇具参考价值；HN 第 5（359 分）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.openbridge.no",
+          "title": "OpenBridge, a modern standard for industrial UIs",
+          "rank": 5,
+          "score": 359,
+          "score_kind": "score"
+        }
+      ]
+    }
+  ]
+}
