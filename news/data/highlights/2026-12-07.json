@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-07",
+  "generated": "2026-12-07T08:23:30-05:00",
+  "by": "joe",
+  "summary": "今天最受瞩目的是 **AI 与形式化数学迎来双突破**：腾讯混元公布 **[HY-Math](https://hy.tencent.ai/research/hymath?langVersion=en)**（HN 第 2，940 分），开源模型 Hy4 与多 Agent 框架 HyProver 攻克 140 道未解数学题中的 65 道（含 65 年未解的 Hammer 几何断层问题）并公开 416 条推理轨迹；IAS 与普林斯顿数学家托管了 **[450 万行匿名 Lean 4 证明](https://www.math.ias.edu/~bhatt/resolutions/index.html)**（HN 第 7），已编译通过、直指 60 年未解的正特征奇点解消（顶层定义待学界复核）。昨日加密危机则升级至监管层：路透曝 **[NSA 酝酿限制 AI 密码学研究](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)**（HN 第 8），三大实验室均已暂停相关探索；社区同步上线椭圆曲线破解预警站 **[ecdlp.live](https://ecdlp.live/)**。\n\n行业趋势上，对闭源大厂的治理与商业透明度审视持续升温：Anthropic 同日因 **[Claude 消耗用户自有 token 生成官方 bug 报告](https://twitter.com/game00dev/status/2129709935953076495)**（HN 第 6）及 **[Opus 5.5 在 42.8% 企业提示中静默改写业务指令](https://twitter.com/rohanpaul_ai/status/2128994665320079536)**（HN 第 12）遭集中吐槽；投研侧关注 **[OpenAI CFO 坦言「30 亿美元广告年化收入」系单日推算](https://twitter.com/ns123abc/status/2128911006709457268)**（HN 第 9），引发对 AI [ARR 口径水分](https://maddo.xxx/thoughts/arr-stands-for-fraud.html)的再讨论。\n\n和你关注的 **编码 Agent、前端交互、医学影像与训练理论**直接相关的有五项：HN 榜首（1,010 分）**[《LLM UI 异味与规避指南》](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)** 剖析 AI 界面陷入紫渐变与玻璃拟态的根源并给出克制清单；GitHub 热榜上新 Rust 推理引擎 **[Magnitude](https://github.com/magnitudedev/magnitude)**（+1,026⭐，GPU/内存/SSD 调度、共享前缀缓存，一键连 Codex）与面向 Claude Code/Codex 的交互式架构图 Skill **[Archify](https://github.com/tt-a1i/archify)**（+713⭐）；Google 开源医学多模态 MoE **[MedGemma 2（26B-A4B）](https://huggingface.co/google/medgemma-2-26B-A4B-it)**，覆盖放射/病理影像与临床 MCP 工具；苏剑林则发表 **[《最优截断阈值的 Scaling Law》](https://kexue.fm/archives/12042)**，推导 BytePiece 截断阈值经验律。",
+  "items": [
+    {
+      "title_zh": "腾讯混元发布 HY-Math：开源模型 Hy4 与多 Agent 框架 HyProver 攻克 65 道未解数学问题",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "why": "在 140 道跨 7 大数学领域的未解公开题基准 HYM140 上，开源模型 Hy4 独立解出 52 题、多 Agent 推理框架 HyProver 再解 13 题（含 65 年未解的 Hammer 1961 X 射线几何断层问题），并完整公开 416 条成败原始推理轨迹供学界核验；HN 第 2（940 分）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "title": "Making open-source models reliable research assistants for mathematicians",
+          "rank": 2,
+          "score": 940,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "IAS 与普林斯顿数学家托管 450 万行匿名 Lean 4 证明，冲刺正特征奇点解消",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "why": "数学家 Bhargav Bhatt 与 János Kollár 耗时数日编译通过匿名的 450 万行 Lean 4 代码（并附 LLM 自动生成的导读 PDF），声称解决广中平祐菲尔兹奖工作 60 年来悬而未决的正特征与混合特征奇点解消，目前等待学界核查顶层形式化定义等价性；HN 第 7（435 分）。",
+      "tag": "论文",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+          "title": "Anonymous Lean proof of resolution of singularities",
+          "rank": 7,
+          "score": 435,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "《LLM UI 异味与规避指南》登顶 HN：拆解 AI 生成界面的炫技陷阱",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "why": "借电影「无动机运镜」精准诊断大模型频出紫渐变、玻璃拟态与冗余装饰的「统计学均值」与 RLHF 炫技诱因，提出以状态沟通与减负为唯一准绳的克制 UI 实践规则，直击 AI 编码与前端交互设计；HN 第 1（1,010 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "title": "LLM UI smells and how to avoid them",
+          "rank": 1,
+          "score": 1010,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "NSA 酝酿限制 AI 密码学研究，三大实验室已暂停相关工作；社区上线椭圆曲线破解金丝雀",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "why": "继昨日 OpenAI 与 Anthropic 联合声明后，路透独家称 NSA 考虑要求私营 AI 密码学研究者持安全许可、重大发现先向 NSA 披露并限制商用探测，Google/OpenAI/Anthropic 均已暂停相关研究；社区同步上线实时椭圆曲线破解基准与预警站 ecdlp.live（HN 合计 657 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "rank": 8,
+          "score": 375,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://ecdlp.live/",
+          "title": "How fast can you break an elliptic curve?",
+          "rank": 11,
+          "score": 282,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Magnitude：Rust 开源 GPU/内存/SSD 本地推理引擎，一键接入 Codex 等并发编码 Agent",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "why": "Apache 2.0 开源本地推理引擎，将 MoE 专家流式分布到 GPU、RAM 与 SSD 并按芯片自动编译优化，原生提供面向并发 Agent 的弹性 KV 内存与共享前缀缓存，一键接入 Codex、OpenCode 等工具；今日 GitHub Trending 新进第 7（+1,026⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "title": "magnitudedev/magnitude",
+          "rank": 7,
+          "score": 1026,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "Archify：面向 Claude Code / Codex / Cursor 的开源交互式架构图与 PR 导览 Skill",
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "why": "可将想法、规划或完整代码库转化为 10 类交互式 HTML 架构图、架构诊断报告、PR 导览与 1080p 演示视频，原生作为 Agent Skill 适配 Claude Code、Codex CLI、Cursor 与 OpenCode，兼顾编码 Agent 与可视化交互；今日 GitHub Trending 新进第 15（+713⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/tt-a1i/archify",
+          "title": "tt-a1i/archify",
+          "rank": 15,
+          "score": 713,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "Google 开源 MedGemma 2（26B-A4B MoE）：面向医学影像与临床 Agent 工作流的多模态模型",
+      "title": "google/medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "why": "基于 Gemma 4 的 26B 总参/4B 激活开源医学多模态 MoE（256K 上下文），覆盖放射、病理、皮肤与眼科影像理解，并强化 FHIR/SQL/Python 与 MCP 临床工具调用能力，精准契合医学影像与开源模型方向；新进 Hugging Face 热门模型第 9（❤519）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+          "title": "google/medgemma-2-26B-A4B-it",
+          "rank": 9,
+          "score": 519,
+          "score_kind": "likes"
+        }
+      ]
+    }
+  ]
+}
