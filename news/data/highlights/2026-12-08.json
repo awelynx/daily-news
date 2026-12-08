@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-08T08:23:00-05:00",
+  "by": "joe",
+  "summary": "今天最值得关注的两件事，一是 **端侧 Agent 模型与开源语音双双刷新上限**：面壁智能开源 **[MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)**（HF 热门模型新进第 10，❤981），专为端侧 Agent 设计并兼容 Codex 与 Claude Code，凭原生预取路由训练在 iPhone 18 Pro Max 约 3GB 内存下跑出 30 tok/s，并成为首个达到 IMO 金牌水准（CMO 2026 官方金牌 123/126）的端侧模型；**[Cohere Transcribe 2](https://cohere.com/blog/transcribe-2)** 跨 HN、HF 与 Product Hunt 同步上榜，以 Apache 2.0 开源 2B 与 450M Nano 语音识别模型，登顶 Open ASR 榜单并支持 14 语种词级时间戳。另一大热点是 **AI 数学研究再升级**：继昨日混元 HY-Math 与匿名 Lean 证明后，数论学者 **[Alpöge 宣称借 Claude 攻克 ABC、Vojta 等一揽子核心猜想](https://twitter.com/__alpoge__/status/2130080183470411888)**（HN 第 8），先放出定理陈述待核验，引发社区热议前沿闭源模型拉大科研代差。\n\n行业趋势呈两条主线。底层安全侧，Linux 内核同日曝出两项历史级高危网络漏洞——影响 4.11 起全配置的 **[TCP 端口劫持 CVE-2026-143532](https://www.openwall.com/lists/oss-security/2026/12/07/3)**（HN 第 4，666 分）与潜伏 21 年的 **[IPv6 防火墙绕过 CVE-2026-139281](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)**（CVSS 9.1），同期自主红队 Agent **[Decepticon](https://github.com/BitterSecurity/Decepticon)** 冲上 GitHub 热榜（+713⭐），服务器宜尽快补丁。开发文化侧，HN 热议 Vibe Coding 的两面：既有 **[海洋保育员在野外用 Agent 现写科研软件](https://fig.blue/posts/they-are-vibecoding-in-the-field/)**（HN 第 6），也有关于 **[「AI 技巧」是否有门槛](https://news.ycombinator.com/item?id=50796504)** 与 **[AI 时代学习价值](https://news.ycombinator.com/item?id=50797973)** 的数百楼激辩。\n\n和你最关注的 **编码 Agent 编排与前端设计**直接相关的还有三项：HF 新上榜的 **[Harness Leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard)**（Spaces 第 4，❤668）固定模型权重与推理档位，在 Terminal-Bench 2.1 与 DeepSWE v1.1 上横评 Claude Code、Codex、OpenCode、Antigravity CLI、Mistral Vibe 等 20 款编码 Agent 脚手架并公开全量轨迹；Anthropic 工程团队发布 **[企业 Agent 落地五阶段手册](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)**，拆解评测与生产影子模式；另有面向 Claude Code/Codex 的编排工具 **[ruflo](https://github.com/ruvnet/ruflo)** 与复刻《最终幻想 7》风格的 React UI 库 **[Materia-UI](https://www.materia-ui.com/)**（HN 第 3，752 分）可顺手一看。",
+  "items": [
+    {
+      "title_zh": "面壁智能开源 MiniCPM5-15B-A2.5B：端侧 Agent 稀疏 MoE 首达 IMO 金牌推理水准",
+      "title": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "why": "Apache 2.0 开源 15B 总参 / 2.5B 激活端侧 Agent 模型，兼容 Codex、Claude Code 与 DeepSeek Harness，凭原生预取路由训练在 iPhone 18 Pro Max 约 3GB 内存跑出 30 tok/s（无内存限制 52 tok/s），并拿下 CMO 2026 官方金牌（123/126）及 IMO 2026 自测 32 分；新进 HF 热门模型第 10（❤981）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+          "title": "openbmb/MiniCPM5-15B-A2.5B",
+          "rank": 10,
+          "score": 981,
+          "score_kind": "likes"
+        }
+      ]
+    },
+    {
+      "title_zh": "Harness Leaderboard 上线：固定同一模型权重，横评 20 款编码 Agent 脚手架",
+      "title": "harness-hub/harness-leaderboard",
+      "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "why": "在 Terminal-Bench 2.1 与 DeepSWE v1.1 上锁定相同开源模型与推理档位（3 次重复并附置信区间），横向实测 Claude Code、Codex、OpenCode、Antigravity CLI、Mistral Vibe、Cline 等 20 款编码 Agent 脚手架并公开全量轨迹，直击 Agent 编排选型痛点；新进 HF 热门 Spaces 第 4（❤668）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-spaces",
+          "name": "Hugging Face 热门 Spaces",
+          "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+          "title": "harness-hub/harness-leaderboard",
+          "rank": 4,
+          "score": 668,
+          "score_kind": "likes"
+        }
+      ]
+    },
+    {
+      "title_zh": "Cohere 开源 Transcribe 2 及 450M Nano 版：登顶 Open ASR 榜单的 Apache 2.0 语音模型",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "why": "2B 主模型与 450M 端侧 Nano 版双双以 Apache 2.0 开源，覆盖含中文在内 14 种语言，原生支持词级时间戳、语种检测、逐字/规整双模式与强制对齐，刷新 Open ASR 开源最低词错率并已接入 Superwhisper 等本地听写工具；跨 HN 第 12（387 分）、HF 第 9 与 Product Hunt 同步上榜。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "rank": 12,
+          "score": 387,
+          "score_kind": "score"
+        },
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+          "title": "CohereLabs/cohere-transcribe-2.0",
+          "rank": 9,
+          "score": 355,
+          "score_kind": "likes"
+        },
+        {
+          "source": "producthunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/cohere-2",
+          "title": "Cohere Transcribe 2",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "title_zh": "数论学者 Alpöge 宣称借 Claude 攻克 ABC、Vojta 与有效 Mordell 等一揽子核心猜想",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "why": "继广义黎曼猜想之后，数论学者 Levent Alpöge 称与匿名合作者重度使用 Claude 找到关键定义并宣称一举拿下 ABC、Vojta、有效 Roth/Mordell/Zilber-Pink 等多项数论核心猜想（目前已先放出定理陈述包，完整证明待公开核验），在 HN 引发 369 条关于前沿模型扩大科研算力鸿沟的讨论；HN 第 8（428 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+          "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "rank": 8,
+          "score": 428,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Linux 内核同日曝出两大历史级高危网络漏洞：9 年 TCP 端口劫持与 21 年 IPv6 防火墙绕过",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "why": "CVE-2026-143532（CVSS 7.8）影响 4.11 起所有未补丁内核，普通用户或沙箱进程可劫持监听 0.0.0.0 的 TCP 端口；CVE-2026-139281（CVSS 9.1）潜伏 21 年，借 IPv6 分片重组 u8 偏移回绕可免认证绕过 iptables/nftables 防火墙，两者均已释出稳定版补丁，线上节点需尽快升级内核（HN 合计 975 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "rank": 4,
+          "score": 666,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+          "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+          "rank": 13,
+          "score": 309,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Anthropic 工程团队公开企业级 AI Agent 落地方法论（5 阶段 13 步）",
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "why": "Anthropic 前线部署工程（FDE）团队总结一线客户实践，拆解从场景判断、架构与验收标准设计、构建评测集持续爬坡到生产影子模式与合规签批的 5 阶段 13 步落地手册，对把 Agent 原型真正推向生产环境很有实操参考价值；Claude Blog 今日唯一新文。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "claude-blog",
+          "name": "Claude Blog",
+          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "title": "How Anthropic's engineers turn ideas into AI agents"
+        }
+      ]
+    },
+    {
+      "title_zh": "Decepticon：面向红队渗透的开源自主攻击 Agent 冲上 GitHub 热榜",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "why": "本地 Docker Compose 一键拉起 LiteLLM、Neo4j、LangGraph 与隔离沙箱的自主红队渗透 Agent，并可按需调度 BloodHound CE、Sliver C2 与 Ghidra 等安全工具链（团队正全面转向 Rust 与桌面端），折射自主安全 Agent 的工程化提速；今日 GitHub Trending 新进第 12（+713⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "title": "BitterSecurity/Decepticon",
+          "rank": 12,
+          "score": 713,
+          "score_kind": "stars"
+        }
+      ]
+    }
+  ]
+}
