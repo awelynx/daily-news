@@ -7,5 +7,41 @@
   "source": "openai",
   "name": "OpenAI News",
   "time": "2026-12-08T08:52:24-05:00"
+ },
+ {
+  "id": "https://openai.com/index/vulnerability-response-with-ai",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "note": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-08T20:06:26-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "note": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-08T20:06:26-05:00"
+ },
+ {
+  "id": "/blog/our-prs-doubled-every-45-days/",
+  "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+  "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+  "note": "",
+  "source": "claude-dev",
+  "name": "Claude Developer Blog",
+  "time": "2026-12-08T20:06:26-05:00"
+ },
+ {
+  "id": "/blog/unhobbling-agent-harnesses/",
+  "title": "Unhobbling agent harnesses",
+  "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "note": "",
+  "source": "claude-dev",
+  "name": "Claude Developer Blog",
+  "time": "2026-12-08T20:06:26-05:00"
  }
 ]

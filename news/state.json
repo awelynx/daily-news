@@ -38,6 +38,8 @@
   ],
   "last_new": "2026-12-06",
   "alerted": [
+   "https://openai.com/index/vulnerability-response-with-ai",
+   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
    "https://openai.com/index/millennium-expands-openai-access"
   ]
  },
@@ -98,7 +100,10 @@
    "/blog/getting-started-with-claude-code-mods/"
   ],
   "last_new": "2026-11-24",
-  "alerted": []
+  "alerted": [
+   "/blog/our-prs-doubled-every-45-days/",
+   "/blog/unhobbling-agent-harnesses/"
+  ]
  },
  "kexue": {
   "seen": [
