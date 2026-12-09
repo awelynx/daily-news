@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09T08:22:30-05:00",
+  "by": "joe",
+  "summary": "今天最受瞩目的两件事，一是 **Google DeepMind 发布图像模型 [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)**（HN 榜首，1,143 分），主打精准可控编辑——支持单独隔离对象、拆分可编辑图层与透明背景、多轮修改保持角色光影一致及最高 8K 超分，并同步接入 Gemini API、Adobe 与 Figma。二是 **OpenRouter 发布年度报告 [《State of AI, 2026》](https://openrouter.ai/state-of-ai/2026)**（HN 第 6，514 分），以全年 3.13 千万亿 token（同比增 25 倍）实证 Agent 拐点：2 月 6 日起 Agent 流量首次反超人类对话，11 月已占总 token 的 79%，平均单会话 112 轮、工具调用率达 80%。\n\n行业趋势呈两条主线。一是 AI 正在重塑经典科研与工程边界：89 岁的 **[高德纳在年度圣诞演讲《Claude 与计算机程序设计艺术》](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)**（HN 第 4，936 分）坦言，2026 年被 AI 批量挑错淹没——单封邮件动辄附带几十至两百余处勘误，迫使他暂停延续数十年的 $2.56 捉虫悬赏。二是安全治理与产业落地同步提速：承接前两日密码学风波，学界发文 **[反对限制 LLM 用于公开密码学研究](https://web.eecs.umich.edu/~paulgrub/essay.html)**（HN 第 9），OpenAI 公布 **[用 Codex 协同处置高危漏洞](https://openai.com/index/vulnerability-response-with-ai)**；投研侧，多策略量化巨擘 **[Millennium 扩大与 OpenAI 的多年合作](https://openai.com/index/millennium-expands-openai-access)**，将 ChatGPT 与 Codex 推向更多投研团队。\n\n和你最关注的 **编码 Agent 脚手架、系统验证与 3D 方向**直接相关的干货今天尤为密集：Anthropic 工程团队连发三篇——**[《Unhobbling agent harnesses》](https://claude.dev/blog/unhobbling-agent-harnesses/)** 指出前沿模型下「过度脚手架」反而拖后腿，Claude Code 已为 Opus 5 / Fable 5 删去超 80% 固定系统提示词并在 `claude-api` Skill 新增 `harness-audit` 审计命令；**[《Our PRs doubled every 45 days》](https://claude.dev/blog/our-prs-doubled-every-45-days/)** 复盘周合并 PR 涨超 12 倍时靠 AI Code Review 拦下近 80% 事故；还发布面向 Agent 与 MCP 的开源凭证标准 **[WAG](https://claude.com/resources/articles/workload-authorization-grant)**。开源侧，Google 推出基于 Lean 4 最小信任核的 Rust 验证器 **[Anneal](https://github.com/google/anneal)**（HN 第 7），GitHub 热榜新进「可自我学习」的 Agent 记忆系统 **[Hindsight](https://github.com/hindsightai/hindsight)**（+1,563⭐）与帮 Claude Code/Codex 压缩 99% 工具上下文占用的 **[context-mode](https://github.com/mksglu/context-mode)**；3D 方向可关注 Niantic Spatial 的空间基础模型 **[Vega](https://www.nianticspatial.com/blog/vega)**（HN 第 8），支持室级至城级高斯泼溅与对齐网格重建。",
+  "items": [
+    {
+      "title_zh": "Google DeepMind 发布 Nano Banana 3：支持对象隔离、分层编辑与 8K 超分的精准图像模型",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "why": "主打精准可控图像生成与编辑，支持隔离画面对象、拆分为可编辑图层与透明背景、多轮角色/光影一致性保持及最高 8K 超分，今日起陆续登陆 Gemini 应用、AI Studio、Gemini API 以及 Adobe 与 Figma；HN 第 1（1,143 分，527 评论）。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "title": "Nano Banana 3",
+          "rank": 1,
+          "score": 1143,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Anthropic《给 Agent Harness 松绑》：前沿模型下删去 80% 固定系统提示词反更稳",
+      "title": "Unhobbling agent harnesses",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "why": "系统拆解束缚前沿模型的脚手架反模式，披露 Claude Code 已为 Opus 5 / Fable 5 删除超 80% 固定提示词规则而编码评测无损，并在 claude-api Skill 中开源 harness-audit 与 prompt-audit 审计命令，直击 Agent 编排核心；Claude Developer Blog 新文。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "claude-dev",
+          "name": "Claude Developer Blog",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "title": "Unhobbling agent harnesses"
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenRouter《State of AI, 2026》：3.13 千万亿 token 实证，Agent 流量占比已达 79%",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "why": "汇总全年 3.13 千万亿 token（同比暴涨 25 倍、周峰值 250 万亿）真实调用数据：2026 年 2 月 6 日 Agent 流量首次反超人类，11 月占比飙至 79%（消费占比过半），平均单会话 112 轮且工具调用率达 80%；HN 第 6（514 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "title": "State of AI, 2026",
+          "rank": 6,
+          "score": 514,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Google 开源 Anneal：基于 Lean 4 最小信任核的 Rust 形式化验证器",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "why": "将 Rust 的编译期保证延伸至 unsafe 代码与功能正确性，把可靠性隔离在极小的 MIR-to-Lean 4 信任核内，对程序、规约与证明交叉校验并生成可读验证回执，顺应 AI 辅助形式化验证热潮；HN 第 7（467 分）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://github.com/google/anneal",
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "rank": 7,
+          "score": 467,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "高德纳年度圣诞演讲《Claude 与计算机程序设计艺术》引发社区热议",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "why": "89 岁高德纳回顾自己从 2022 年严词批 AI 到 2026 年被 AI 批量查出的《TAOCP》勘误潮淹没（单封邮件动辄几十至逾两百处错误），被迫暂停延续数十年的 $2.56 捉虫悬赏，引发 599 条深度讨论；HN 第 4（936 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "rank": 4,
+          "score": 936,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Hindsight：强调「随经验自我学习」的 MIT 开源 Agent 记忆系统",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "why": "围绕 retain / recall / reflect 三操作与心智模型构建长期记忆而非单纯对话检索，原生提供 MCP 服务、嵌入式 Python 与编码 Agent 集成，与前几日「SQL 原始日志」路线形成对照；今日 GitHub Trending 新进第 5（+1,563⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/hindsightai/hindsight",
+          "title": "hindsightai/hindsight",
+          "rank": 5,
+          "score": 1563,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "Niantic Spatial 发布物理 AI 空间基础模型 Vega：支持室级至城级高斯泼溅 3D 重建",
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "why": "基于真实世界多传感器数据（手机、360°、LiDAR、无人机）训练的空间基础模型，覆盖米制尺度的 3D 高斯泼溅与对齐网格重建、无 GPS 视觉定位及三维语义理解，契合 3D 视觉与重建方向；HN 第 8（440 分）。",
+      "tag": "产品",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.nianticspatial.com/blog/vega",
+          "title": "Vega",
+          "rank": 8,
+          "score": 440,
+          "score_kind": "score"
+        }
+      ]
+    }
+  ]
+}

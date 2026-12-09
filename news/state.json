@@ -1,47 +1,45 @@
 {
  "openai": {
   "seen": [
+   "https://openai.com/index/vulnerability-response-with-ai",
+   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "https://openai.com/index/millennium-expands-openai-access",
    "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "https://openai.com/index/expanding-ai-access-california-government",
    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "https://openai.com/index/how-we-measure-alignment",
    "https://openai.com/business/customer-stories/intuit",
-   "https://openai.com/business/customer-stories/pillsbury",
-   "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "https://openai.com/business/customer-stories/leave-a-nest",
-   "https://openai.com/index/combatting-adversarial-distillation",
-   "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "https://openai.com/business/customer-stories/momentic",
-   "https://openai.com/index/perplexity-and-intelligence",
-   "https://openai.com/business/learn/pr-scans-demo",
    "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+   "https://openai.com/index/introducing-medchembench",
+   "https://openai.com/business/learn/pr-scans-demo",
+   "https://openai.com/business/customer-stories/hebbia",
+   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "https://openai.com/index/perplexity-and-intelligence",
+   "https://openai.com/business/customer-stories/godaddy",
+   "https://openai.com/business/customer-stories/intentful-dots",
+   "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
    "https://openai.com/index/people-must-remain-in-control-of-the-future",
    "https://openai.com/business/customer-stories/ifood",
-   "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-   "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "https://openai.com/business/customer-stories/godaddy",
+   "https://openai.com/business/customer-stories/pillsbury",
    "https://openai.com/index/searching-for-distant-planets-with-astra",
-   "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "https://openai.com/business/customer-stories/intentful-dots",
-   "https://openai.com/business/customer-stories/hebbia",
-   "https://openai.com/index/introducing-shirudo",
-   "https://openai.com/business/learn/codex-security-plugin-demo",
-   "https://openai.com/index/openai-aws-reinvent-2026",
+   "https://openai.com/business/customer-stories/smart-biz-it-dots",
    "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "https://openai.com/index/expanding-our-salesforce-partnership",
-   "https://openai.com/index/introducing-medchembench",
+   "https://openai.com/index/openai-aws-reinvent-2026",
+   "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+   "https://openai.com/index/introducing-shirudo",
+   "https://openai.com/index/combatting-adversarial-distillation",
+   "https://openai.com/business/customer-stories/momentic",
+   "https://openai.com/business/customer-stories/leave-a-nest",
+   "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "https://openai.com/business/learn/codex-security-plugin-demo",
    "https://openai.com/business/learn/deploying-daybreak-red",
+   "https://openai.com/index/the-demand-for-frontier-intelligence",
    "https://openai.com/business/customer-stories/netomi-2026",
-   "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+   "https://openai.com/index/expanding-our-salesforce-partnership"
   ],
-  "last_new": "2026-12-06",
-  "alerted": [
-   "https://openai.com/index/vulnerability-response-with-ai",
-   "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "https://openai.com/index/millennium-expands-openai-access"
-  ]
+  "last_new": "2026-12-09"
  },
  "anthropic": {
   "seen": [
@@ -54,56 +52,55 @@
    "/news/ai-for-science-expands-foundations-research-institutions",
    "/news/expanding-partnership-gsa",
    "/news/donating-agent-skills-to-the-agentic-ai-foundation",
-   "/news/public-benefit-fund",
-   "/news/s1-sec"
+   "/news/s1-sec",
+   "/news/public-benefit-fund"
   ],
-  "last_new": "2026-12-06",
-  "alerted": []
+  "last_new": "2026-12-06"
  },
  "claude-blog": {
   "seen": [
+   "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+   "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+   "https://claude.com/resources/articles/workload-authorization-grant",
    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
    "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
    "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
    "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-   "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-   "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-   "https://claude.com/resources/articles/claude-meetings",
-   "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-   "https://claude.com/resources/articles/claude-for-manufacturing",
-   "https://claude.com/resources/articles/building-always-on-agents",
-   "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
    "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
-   "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
-   "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-   "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+   "https://claude.com/resources/articles/building-always-on-agents",
+   "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
    "https://claude.com/resources/articles/introducing-claude-ship",
+   "https://claude.com/resources/articles/claude-for-manufacturing",
+   "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+   "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+   "https://claude.com/resources/articles/claude-meetings",
+   "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "https://claude.com/resources/articles/claude-tag-guide-for-startups",
+   "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+   "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
    "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
    "https://claude.com/resources/articles/install-as-app",
-   "https://claude.com/resources/articles/linked-billing-on-claude-platform"
+   "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work"
   ],
-  "last_new": "2026-12-08",
-  "alerted": []
+  "last_new": "2026-12-09"
  },
  "claude-dev": {
   "seen": [
+   "/blog/our-prs-doubled-every-45-days/",
+   "/blog/unhobbling-agent-harnesses/",
    "/blog/the-work-after-you-open-a-pr/",
    "/blog/chaos-loop-claude-docs-launch/",
    "/blog/how-the-claude-code-team-thinks-about-verification/",
    "/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
    "/blog/which-claude-model-should-you-build-with/",
    "/blog/solving-code-review-at-anthropic/",
+   "/blog/getting-started-with-claude-code-mods/",
    "/blog/building-effective-agent-automations/",
-   "/blog/claude-code-in-the-cloud/",
-   "/blog/getting-started-with-claude-code-mods/"
+   "/blog/claude-code-in-the-cloud/"
   ],
-  "last_new": "2026-11-24",
-  "alerted": [
-   "/blog/our-prs-doubled-every-45-days/",
-   "/blog/unhobbling-agent-harnesses/"
-  ]
+  "last_new": "2026-12-09"
  },
  "kexue": {
   "seen": [
@@ -112,11 +109,11 @@
    "https://kexue.fm/archives/12029",
    "https://kexue.fm/archives/12024",
    "https://kexue.fm/archives/12014",
-   "https://kexue.fm/archives/11993",
    "https://kexue.fm/archives/11985",
-   "https://kexue.fm/archives/12010",
+   "https://kexue.fm/archives/12003",
    "https://kexue.fm/archives/11980",
-   "https://kexue.fm/archives/12003"
+   "https://kexue.fm/archives/11993",
+   "https://kexue.fm/archives/12010"
   ],
   "last_new": "2026-12-07"
  },
@@ -131,66 +128,6 @@
  },
  "hn": {
   "streak": {
-   "50783703": [
-    "2026-12-07",
-    1
-   ],
-   "50784883": [
-    "2026-12-07",
-    1
-   ],
-   "50787332": [
-    "2026-12-07",
-    1
-   ],
-   "50790743": [
-    "2026-12-07",
-    1
-   ],
-   "50785014": [
-    "2026-12-07",
-    1
-   ],
-   "50788769": [
-    "2026-12-07",
-    1
-   ],
-   "50790089": [
-    "2026-12-07",
-    1
-   ],
-   "50787397": [
-    "2026-12-07",
-    1
-   ],
-   "50784182": [
-    "2026-12-07",
-    1
-   ],
-   "50784058": [
-    "2026-12-07",
-    1
-   ],
-   "50785772": [
-    "2026-12-07",
-    1
-   ],
-   "50788570": [
-    "2026-12-07",
-    1
-   ],
-   "50787563": [
-    "2026-12-07",
-    1
-   ],
-   "50789142": [
-    "2026-12-07",
-    1
-   ],
-   "50790663": [
-    "2026-12-07",
-    1
-   ],
    "50798828": [
     "2026-12-08",
     1
@@ -250,80 +187,100 @@
    "50803168": [
     "2026-12-08",
     1
+   ],
+   "50810966": [
+    "2026-12-09",
+    1
+   ],
+   "50808749": [
+    "2026-12-09",
+    1
+   ],
+   "50810882": [
+    "2026-12-09",
+    1
+   ],
+   "50809071": [
+    "2026-12-09",
+    1
+   ],
+   "50812001": [
+    "2026-12-09",
+    1
+   ],
+   "50810899": [
+    "2026-12-09",
+    1
+   ],
+   "50818064": [
+    "2026-12-09",
+    1
+   ],
+   "50813095": [
+    "2026-12-09",
+    1
+   ],
+   "50813672": [
+    "2026-12-09",
+    1
+   ],
+   "50814491": [
+    "2026-12-09",
+    1
+   ],
+   "50810194": [
+    "2026-12-09",
+    1
+   ],
+   "50811152": [
+    "2026-12-09",
+    1
+   ],
+   "50810573": [
+    "2026-12-09",
+    1
+   ],
+   "50816784": [
+    "2026-12-09",
+    1
+   ],
+   "50812260": [
+    "2026-12-09",
+    1
    ]
   },
-  "prev_run": "2026-12-07",
-  "last_run": "2026-12-08"
+  "prev_run": "2026-12-08",
+  "last_run": "2026-12-09"
  },
  "github-trending": {
   "streak": {
-   "bitcoin/bitcoin": [
-    "2026-12-07",
-    4
-   ],
    "thesysdev/openui": [
     "2026-12-08",
     5
    ],
-   "Infisical/infisical": [
-    "2026-12-07",
-    4
-   ],
    "ChromeDevTools/chrome-devtools-mcp": [
-    "2026-12-08",
-    5
-   ],
-   "jundot/omlx": [
-    "2026-12-07",
-    3
+    "2026-12-09",
+    6
    ],
    "unslothai/unsloth": [
-    "2026-12-08",
-    4
-   ],
-   "Niko1221/Strata": [
-    "2026-12-07",
-    3
+    "2026-12-09",
+    5
    ],
    "RinDig/icm-architect": [
     "2026-12-08",
     3
    ],
-   "jesdga95/basalt": [
-    "2026-12-07",
-    1
-   ],
    "magnitudedev/magnitude": [
-    "2026-12-08",
-    2
-   ],
-   "lukasz-madon/awesome-remote-job": [
-    "2026-12-07",
-    1
-   ],
-   "flectar/mail": [
-    "2026-12-07",
-    1
-   ],
-   "jackwener/OpenCLI": [
-    "2026-12-07",
-    1
-   ],
-   "avelino/awesome-go": [
-    "2026-12-07",
-    1
-   ],
-   "tt-a1i/archify": [
-    "2026-12-07",
-    1
+    "2026-12-09",
+    3
    ],
    "helm/helm": [
     "2026-12-08",
     1
    ],
    "ruvnet/ruflo": [
-    "2026-12-08",
-    1
+    "2026-12-09",
+    2
    ],
    "prettier/prettier": [
     "2026-12-08",
@@ -338,91 +295,55 @@
     1
    ],
    "elastic/elasticsearch": [
-    "2026-12-08",
-    1
+    "2026-12-09",
+    2
    ],
    "nodejs/node": [
     "2026-12-08",
     1
    ],
    "BitterSecurity/Decepticon": [
-    "2026-12-08",
-    1
+    "2026-12-09",
+    2
    ],
    "rancher/rancher": [
-    "2026-12-08",
-    1
+    "2026-12-09",
+    2
    ],
    "goharbor/harbor": [
     "2026-12-08",
     1
+   ],
+   "hindsightai/hindsight": [
+    "2026-12-09",
+    1
+   ],
+   "mksglu/context-mode": [
+    "2026-12-09",
+    1
+   ],
+   "PurpleDoubleD/locally-uncensored": [
+    "2026-12-09",
+    1
+   ],
+   "langbot-app/LangBot": [
+    "2026-12-09",
+    1
+   ],
+   "ethanplusai/sellbird": [
+    "2026-12-09",
+    1
+   ],
+   "XiaomingX/ai-money-maker-handbook": [
+    "2026-12-09",
+    1
    ]
   },
-  "prev_run": "2026-12-07",
-  "last_run": "2026-12-08"
+  "prev_run": "2026-12-08",
+  "last_run": "2026-12-09"
  },
  "linuxdo": {
   "streak": {
-   "https://linux.do/t/topic/3315633": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3314256": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3315361": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3312522": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3312828": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3313431": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3314203": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3313633": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3315032": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3313620": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3313139": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3312539": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3313735": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3315774": [
-    "2026-12-07",
-    1
-   ],
-   "https://linux.do/t/topic/3313638": [
-    "2026-12-07",
-    1
-   ],
    "https://linux.do/t/topic/3320144": [
     "2026-12-08",
     1
@@ -482,141 +403,157 @@
    "https://linux.do/t/topic/3319157": [
     "2026-12-08",
     1
+   ],
+   "https://linux.do/t/topic/3324771": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3328409": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3325100": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3330536": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3326085": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3328943": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3327000": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3329396": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3324890": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3326932": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3327640": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3326018": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3325471": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3325197": [
+    "2026-12-09",
+    1
+   ],
+   "https://linux.do/t/topic/3327580": [
+    "2026-12-09",
+    1
    ]
   },
-  "prev_run": "2026-12-07",
-  "last_run": "2026-12-08"
+  "prev_run": "2026-12-08",
+  "last_run": "2026-12-09"
  },
  "hf-models": {
   "streak": {
    "thinkingmachines/Inkling-2-Mini": [
-    "2026-12-08",
-    17
+    "2026-12-09",
+    18
    ],
    "baidu/Unlimited-SVG": [
-    "2026-12-08",
-    8
+    "2026-12-09",
+    9
    ],
    "Amazon-FMR/Ergo": [
-    "2026-12-08",
-    7
+    "2026-12-09",
+    8
    ],
    "Qwen/Qwen4-35B-A3B": [
-    "2026-12-08",
-    5
+    "2026-12-09",
+    6
    ],
    "unsloth/Qwen4-35B-A3B-GGUF": [
-    "2026-12-08",
-    5
+    "2026-12-09",
+    6
    ],
    "google/cellgemma-e4b": [
     "2026-12-08",
     5
    ],
-   "Qwen/Qwen4-35B-A3B-FP8": [
-    "2026-12-07",
-    1
-   ],
    "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF": [
-    "2026-12-08",
-    3
+    "2026-12-09",
+    4
    ],
    "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF": [
-    "2026-12-08",
-    2
-   ],
-   "google/medgemma-2-26B-A4B-it": [
-    "2026-12-07",
-    1
+    "2026-12-09",
+    3
    ],
    "CohereLabs/cohere-transcribe-2.0": [
-    "2026-12-08",
-    1
+    "2026-12-09",
+    2
    ],
    "openbmb/MiniCPM5-15B-A2.5B": [
-    "2026-12-08",
+    "2026-12-09",
+    2
+   ],
+   "google/medgemma-2-E4B-it": [
+    "2026-12-09",
     1
    ]
   },
-  "prev_run": "2026-12-07",
-  "last_run": "2026-12-08"
+  "prev_run": "2026-12-08",
+  "last_run": "2026-12-09"
  },
  "hf-spaces": {
   "streak": {
    "MiniMaxAI/minimax-h3-image": [
-    "2026-12-08",
-    17
+    "2026-12-09",
+    18
    ],
    "kandinskylab/Kandinsky-ImageSR-2.0-Demo": [
-    "2026-12-08",
-    10
-   ],
-   "dlouapre/looped-transformers": [
-    "2026-12-07",
-    9
+    "2026-12-09",
+    11
    ],
    "baidu/Unlimited-SVG": [
-    "2026-12-08",
-    7
+    "2026-12-09",
+    8
    ],
    "google/cellgemma": [
-    "2026-12-08",
-    6
+    "2026-12-09",
+    7
    ],
    "rdata92/LTX-2.3-10Eros": [
     "2026-12-08",
     2
    ],
    "harness-hub/harness-leaderboard": [
-    "2026-12-08",
+    "2026-12-09",
+    2
+   ],
+   "rdata92/qwen-image-21-uncensored": [
+    "2026-12-09",
     1
    ]
   },
-  "prev_run": "2026-12-07",
-  "last_run": "2026-12-08"
+  "prev_run": "2026-12-08",
+  "last_run": "2026-12-09"
  },
  "producthunt": {
   "streak": {
-   "https://www.producthunt.com/products/prestream": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/miga": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/refgrow": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/ante-3": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/featurebase": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/dimble": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/cruise-2": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/socialprofiler": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/openpencil-2": [
-    "2026-12-07",
-    1
-   ],
-   "https://www.producthunt.com/products/gemini-6": [
-    "2026-12-07",
-    1
-   ],
    "https://www.producthunt.com/products/reflex-5": [
     "2026-12-08",
     1
@@ -656,9 +593,49 @@
    "https://www.producthunt.com/products/fish-speech": [
     "2026-12-08",
     1
+   ],
+   "https://www.producthunt.com/products/canva": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/termi-3": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/solid-3": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/typist-3": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/unison-3": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/haiva": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/mistral-7b": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/launchbar-6": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/nekomi": [
+    "2026-12-09",
+    1
+   ],
+   "https://www.producthunt.com/products/agent-bridge-3": [
+    "2026-12-09",
+    1
    ]
   },
-  "prev_run": "2026-12-07",
-  "last_run": "2026-12-08"
+  "prev_run": "2026-12-08",
+  "last_run": "2026-12-09"
  }
 }
