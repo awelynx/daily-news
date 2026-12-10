@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-10T08:23:30-05:00",
+  "by": "joe",
+  "summary": "今天最值得关注的两件事，一是 **Anthropic 为 Messages API 与 Claude Managed Agents 正式上线 [异步工具调用（Async Tools）](https://claude.com/resources/articles/async-tools)**：支持 Opus 4.8 及更新模型，无需修改既有工具定义即可按次声明异步返回，让 Agent 在等待耗时构建、测试或检索时继续并行推进其他子任务并回复用户。二是 **Weight Space Labs 开源 [Theta](https://weightspacelabs.ai/theta/)**（HN 第 6，567 分），首个直接在 5 万个神经网络权重（170B 权重 token）上预训练的 3B 变分自编码基础模型，构建出平滑可微的权重潜空间，支持 94% 同域模型检索、2 倍压缩重建 ResNet-50，以及步数比 Adam 少 2.8 倍的潜空间训练。\n\n行业趋势上，开源能力追赶、能耗实测与安全治理三条线同日交汇。英国 AI 安全研究所（AISI）实测 **[Kimi K3.1 Pro 在新型网络靶场追平 Claude Mythos 5](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges)**（HN 第 10，429 分），成为首个触达该攻防水平且测试中零拒答的开源权重模型；OpenAI 首次基于真实机房记录公布 **[ChatGPT 与 Codex 水电能耗报告](https://openai.com/index/how-much-water-and-electricity-does-ai-use)**，显示单次查询中位仅 0.33 Wh，但 Codex 等长程重任务把均值拉升至 2.9 Wh（高过 90 分位 2.7 Wh）。同时安全与合规压力陡增：HN 榜首呼吁 **[互联网升级加密锁不应由 NSA 拍板](https://soghoian.net/blog/internet-needs-new-locks/)**（1,165 分），紧随其后是 **[诉讼文件曝 Dario Amodei 曾批准 BT 下载 500 万本 LibGen 书籍](https://twitter.com/i/trending/2130681329087906197)**（1,049 分）、**[美国联邦前沿 AI 监管法案草案](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)** 及 **[HashiCorp HCP Terraform 遭未授权访问](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844)**。\n\n和你最关注的 **编码 Agent 脚手架、优化理论、Flow 图像模型与前端框架** 直接相关的还有四项新作：MiniMax 开源 **[MiniMax Code](https://github.com/MiniMax-AI/minimax-code)**（同步登 Product Hunt），附带技术报告揭示同模型下主流编码脚手架 3 倍 token 成本差，并提供 QuickJS Wasm 工具编排与 SQLite 账本驱动的 Bunny 多工作线协调器；苏剑林发布 **[《如何让 GDN2 更稳定一些？（三）》](https://kexue.fm/archives/12045)**，将谱范数约束从事后投影升级为直接参数化在椭球可行域内；Flow Matching 侧，**[Ideogram 4.6 Dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)**（DiT + Flow 架构，同步登 Product Hunt 第 3）放出开源权重；前端与投研方向，Zed 的 Rust GPU UI 框架 **[GPUI](https://github.com/zed-industries/gpui)**（+918⭐）与带 MCP 接口的全球地缘市场看板 **[WorldMonitor](https://github.com/koala73/worldmonitor)** 也新进 GitHub 热榜。",
+  "items": [
+    {
+      "title_zh": "Anthropic 正式上线异步工具调用（Async Tools）：让 Agent 等待耗时工具时不阻塞",
+      "title": "Keep agents working while they wait for tools",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "why": "在 Messages API 全面可用（GA）并登陆 Claude Managed Agents 公测，支持 Opus 4.8 及更新模型；沿用原有工具定义即可按次异步返回结果，使 Agent 在跑测试、构建或检索期间并行推进其他工作并响应用户，直击多 Agent 编排吞吐瓶颈；Claude Blog 新文。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "claude-blog",
+          "name": "Claude Blog",
+          "url": "https://claude.com/resources/articles/async-tools",
+          "title": "Keep agents working while they wait for tools"
+        }
+      ]
+    },
+    {
+      "title_zh": "Weight Space Labs 开源 Theta：首个直接在神经网络权重上预训练的 3B 基础模型",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "why": "基于 5 万个精选 Hugging Face 开源模型（170B 权重 token）训练的 3B 变分自编码模型，以平滑可微的权重潜空间实现 94% 同域模型嵌入检索、2 倍压缩重建 ResNet-50（10 步潜空间微调恢复至 67.4% Top-1）及比 Adam 少 2.8 倍步数的潜空间训练，并开源代码与权重；HN 第 6（567 分）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://weightspacelabs.ai/theta/",
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "rank": 6,
+          "score": 567,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "MiniMax 开源 MiniMax Code（mcode）：聚焦 Token 与注意力效率的编码 Agent 运行时",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "why": "MIT 开源终端编码 Agent 及本地运行时（含技术报告），实测同模型下 8 款脚手架单任务 token 成本相差近 3 倍；内置 QuickJS Wasm 工具编排、缓存友好压缩、四协议 BYOK/MCP/ACP 支持与 SQLite 账本驱动的 Bunny 多工作线协调器；跨 GitHub Trending 第 10（+200⭐）与 Product Hunt 第 10。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "title": "MiniMax-AI/minimax-code",
+          "rank": 10,
+          "score": 200,
+          "score_kind": "stars"
+        },
+        {
+          "source": "producthunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/minimax",
+          "title": "MiniMax Code",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "title_zh": "英国 AISI 实测：开源权重模型 Kimi K3.1 Pro 在新型网络靶场追平 Claude Mythos 5",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "why": "英国 AI 安全研究所首次证实开源权重模型在加强防护的新型长程攻防靶场上达到 2026 年 6 月闭源前沿（Claude Mythos 5）水准，且测试中未触发拒答、无需越狱，印证开源模型正沿 4–7 个月周期持续拉高开放攻防能力基线；HN 第 10（429 分）。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "rank": 10,
+          "score": 429,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenAI 首次发布 ChatGPT 与 Codex 真实能耗与水耗报告：重型编程任务显著拉高均值",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "why": "基于 2026 年 7 月真实数据中心记录，业内首次同时核算机房直耗与发电间接水耗：单次查询中位耗电 0.33 Wh，但 Codex 等长程重任务将均值拉升至 2.9 Wh（高于 90 分位 2.7 Wh），机房中位耗水 0.002 mL、发电间接耗水均值 11 mL；OpenAI News 新文。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "title": "How much water and electricity does AI use?"
+        }
+      ]
+    },
+    {
+      "title_zh": "Ideogram 开源非商用图像生成与编辑模型 Ideogram 4.6 Dev（DiT + Flow Matching）",
+      "title": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "why": "基于 DiT 与 Flow Matching 架构、原生接入 diffusers 生态的文生图与图像编辑权重（非商用许可），承接昨日 Nano Banana 3 的精准编辑热潮，兼顾开源模型与 Flow 生成方向；跨 Hugging Face 热门模型新进第 10（❤499）与 Product Hunt 第 3。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+          "title": "ideogram-ai/Ideogram-4.6-dev",
+          "rank": 10,
+          "score": 499,
+          "score_kind": "likes"
+        },
+        {
+          "source": "producthunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/ideogram",
+          "title": "Ideogram 4.6 Dev",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "title_zh": "苏剑林《如何让 GDN2 更稳定一些？（三）》：直接将参数化构造在椭球可行域内",
+      "title": "如何让GDN2更稳定一些？（三）",
+      "url": "https://kexue.fm/archives/12045",
+      "why": "延续线性注意力变体 GDN2 的谱范数稳定性推导，回应读者提问将「事后垂直投影到椭球」升级为「从一开始将向量参数化在椭球可行域内」，省去事后修正且结构更自然，契合大模型训练与优化理论方向；科学空间今日新文。",
+      "tag": "论文",
+      "sources": [
+        {
+          "source": "kexue",
+          "name": "科学空间（苏剑林）",
+          "url": "https://kexue.fm/archives/12045",
+          "title": "如何让GDN2更稳定一些？（三）"
+        }
+      ]
+    }
+  ]
+}
