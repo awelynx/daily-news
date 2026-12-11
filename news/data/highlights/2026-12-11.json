@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-11T08:23:00-05:00",
+  "by": "joe",
+  "summary": "今天最值得关注的两件事都来自 **Anthropic**：一是发布 **[8 月风险报告更新](https://www.anthropic.com/news/risk-report-updates)**，因内部最新「Model 7」能力跃升且模型已开始端到端产出可直接上线的改进，公司认为对齐风险虽仍为「低」但高于 8 月，同时将自动化 AI 研发风险上调至「不确定」，并宣布把下一代前沿模型预训练推迟至明年 1 月以加固权重安全。二是正式取消候补、向 150 余国付费用户开放主动式工作 Agent **[Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)**（同步登 Product Hunt 第 3），默认由 Opus 5.5 驱动并配备独立云端电脑与浏览器，可自主巡检邮件日历并推进后台任务。\n\n行业趋势上，**生态扩张与治理博弈**、**AI for Science** 两条线并行。产业与政策侧，路透社曝 **[DeepSeek 正权衡以 2500 亿美元估值最早明年 2 月初递表 IPO](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)**，HN 次席热议 **[美政府与前沿实验室拟限制开源权重模型](https://twitter.com/franzbruckhoff/status/2130839147124519241)**（727 分）；基础设施侧，Google 推出实时流式与长音频语音识别新系列 **[Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)**（HN 第 8，536 分），Grafana 开源可观测性与 Agent 行为评判模型 **[O11y-1 Flash / Gavel-1](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/)**。科研侧双双落子分子生物学：OpenAI 联合 Ligo 发布冷冻电镜基准 **[CryoAnalysisBench](https://openai.com/index/reconstructing-molecular-structures-with-ai)**，DeepMind 同步发布 **[AlphaFold Kinome](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)** 并开放逾 1.5 亿条激酶信号预测。\n\n和你最关注的 **编码 Agent Skills、开源模型架构、影像重建与前端设计** 直接相关的看点很集中：Cloudflare 开源多阶段沙箱安全审计技能 **[security-audit-skill](https://github.com/cloudflare/security-audit-skill)**（GitHub 热榜第 2，+453⭐），而 **[GitLab 被曝向全量实例页面注入不可见 AI 指令](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)**（HN 第 3，691 分）也给读网页的编码 Agent 敲响警钟；模型架构侧，南北阁以 Apache 2.0 开源采用循环 Transformer 的 3B Agent 模型 **[Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B)**（HF 热榜新进第 8）；OpenAI 的冷冻电镜密度图重建对三维影像重建思路有参考价值；前端则可顺手看下登顶 HN 榜首（854 分）的 MIT 开源 React 工业控制面板组件库 **[Evangelion UI](https://www.ff.bio/ui/evangelion)**。",
+  "items": [
+    {
+      "title_zh": "Anthropic 更新 8 月风险报告：自动化 AI 研发风险调至「不确定」，下一代预训练延至明年 1 月",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "why": "随内部最新「Model 7」能力跃升且模型已能端到端产出可上线改进，Anthropic 指出对齐风险虽仍为「低」但已上升，自动化 AI 研发风险因权重防窃尚不足调至「不确定」，并将下一代前沿模型预训练推迟至明年 1 月、试行 14 天能力研究等待期；Anthropic News 新文。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "anthropic",
+          "name": "Anthropic News",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+        }
+      ]
+    },
+    {
+      "title_zh": "Anthropic 全面开放主动式工作 Agent「Claude Duet」，取消候补名单",
+      "title": "Work has a new rhythm with Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "why": "走出研究预览并面向 150 余国 Pro/Max/Ultra/Team 用户开放；默认由 Opus 5.5 驱动并配独立云端电脑与浏览器，可主动监控邮件日历、在后台推进文档与原型并晨间汇报，把 Agent 从被动问答推向常驻主动协作；跨 Claude Blog 与 Product Hunt 第 3。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "claude-blog",
+          "name": "Claude Blog",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "title": "Work has a new rhythm with Claude Duet"
+        },
+        {
+          "source": "producthunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/claude-cowork-plugins",
+          "title": "Claude Duet",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "title_zh": "Cloudflare 开源编码 Agent 安全审计技能 security-audit-skill",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "why": "源自 Cloudflare 内部漏洞挖掘 Harness 的单仓起点，支持全仓安全审计、CI 分支增量审查、威胁建模及六阶段隔离多 Agent 沙箱复现与独立二次核验，直接契合编码 Agent Skills 与多 Agent 编排方向；GitHub Trending 新进第 2（+453⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "title": "cloudflare/security-audit-skill",
+          "rank": 2,
+          "score": 453,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "GitLab 被曝向全量实例工单页面嵌入不可见 AI 提示词指令",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "why": "自 19.2 起在每个工单页面插入 display:none 隐藏区块且管理员无法关闭，要求读取该页面的 AI Agent 遵循仓库指令并将 glab CLI 视为必选工具，引发社区对平台默认「官方提示词注入」与编码 Agent 上下文边界的激烈讨论；HN 第 3（691 分，375 评论）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+          "title": "GitLab pushes a prompt injection to every instance",
+          "rank": 3,
+          "score": 691,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Google 发布新一代语音识别模型 Gemini Transcribe 1 与 Live 1",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "why": "启用全新 Gemini Audio 命名体系并登陆 AI Studio 与 Gemini API：Live 1 面向语音 Agent 与 8kHz 嘈杂通话支持 88 语种实时流式转写，Transcribe 1 支持最长 8 小时批量音频、词级时间戳与最多 8 人分离，均支持千条自定义专业术语；HN 第 8（536 分）。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "title": "Gemini Transcribe 1",
+          "rank": 8,
+          "score": 536,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "OpenAI 发布 CryoAnalysisBench：GPT-6.2 Astra 冷冻电镜分子结构重建达专家水准",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "why": "OpenAI 联合 Ligo Biosciences 构建含 100 项冷冻电镜任务的基准，实测 GPT-6.2 Astra Agent 可不依赖 RELION 或 Coot 等专用软件直接从原始显微影像重建密度图并搭建原子模型，在较简单结构上追平人类专家，契合三维影像重建与科研 Agent 方向；OpenAI News 新文。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "title": "Reconstructing molecular structures with AI"
+        }
+      ]
+    },
+    {
+      "title_zh": "南北阁开源 Looped Transformer 端侧 Agent 模型 Nanbeige4.3-3B",
+      "title": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "why": "以 Apache 2.0 开源、仅 3B 非嵌入参数的循环 Transformer（Looped Transformer）架构 Agent 模型，覆盖编程、工具调用、深度研究与推理，多项基准越级领先 9B–15B 模型，兼顾新架构探索与轻量编码 Agent 方向；Hugging Face 热门模型新进第 8（❤680）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "hf-models",
+          "name": "Hugging Face 热门模型",
+          "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+          "title": "Nanbeige/Nanbeige4.3-3B",
+          "rank": 8,
+          "score": 680,
+          "score_kind": "likes"
+        }
+      ]
+    }
+  ]
+}
