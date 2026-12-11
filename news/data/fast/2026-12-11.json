@@ -1,0 +1,56 @@
+[
+ {
+  "id": "https://openai.com/index/investing-in-san-francisco-housing",
+  "title": "Investing in San Francisco",
+  "url": "https://openai.com/index/investing-in-san-francisco-housing",
+  "note": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-11T01:20:32-05:00"
+ },
+ {
+  "id": "https://openai.com/index/honoring-human-rights-defenders",
+  "title": "Honoring human rights defenders",
+  "url": "https://openai.com/index/honoring-human-rights-defenders",
+  "note": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-11T01:20:32-05:00"
+ },
+ {
+  "id": "https://openai.com/policies/au-privacy-information",
+  "title": "Additional privacy information for Australian users",
+  "url": "https://openai.com/policies/au-privacy-information",
+  "note": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-11T01:20:32-05:00"
+ },
+ {
+  "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "title": "Reconstructing molecular structures with AI",
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "note": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-11T01:20:32-05:00"
+ },
+ {
+  "id": "/news/risk-report-updates",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "note": "",
+  "source": "anthropic",
+  "name": "Anthropic News",
+  "time": "2026-12-11T01:20:32-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "title": "Work has a new rhythm with Claude Duet",
+  "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-11T01:20:32-05:00"
+ }
+]

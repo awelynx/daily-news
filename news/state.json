@@ -42,7 +42,13 @@
    "https://openai.com/index/perplexity-and-intelligence",
    "https://openai.com/index/joint-statement-post-quantum-cryptography"
   ],
-  "last_new": "2026-12-10"
+  "last_new": "2026-12-10",
+  "alerted": [
+   "https://openai.com/index/investing-in-san-francisco-housing",
+   "https://openai.com/index/honoring-human-rights-defenders",
+   "https://openai.com/policies/au-privacy-information",
+   "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -58,7 +64,10 @@
    "/news/s1-sec",
    "/news/donating-agent-skills-to-the-agentic-ai-foundation"
   ],
-  "last_new": "2026-12-06"
+  "last_new": "2026-12-06",
+  "alerted": [
+   "/news/risk-report-updates"
+  ]
  },
  "claude-blog": {
   "seen": [
@@ -90,7 +99,10 @@
    "https://claude.com/resources/articles/introducing-claude-ship",
    "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
   ],
-  "last_new": "2026-12-10"
+  "last_new": "2026-12-10",
+  "alerted": [
+   "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+  ]
  },
  "claude-dev": {
   "seen": [
@@ -106,7 +118,8 @@
    "/blog/claude-code-in-the-cloud/",
    "/blog/building-effective-agent-automations/"
   ],
-  "last_new": "2026-12-09"
+  "last_new": "2026-12-09",
+  "alerted": []
  },
  "kexue": {
   "seen": [
