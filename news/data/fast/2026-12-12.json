@@ -1,0 +1,29 @@
+[
+ {
+  "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "title": "Introducing GPT‑6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "note": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-12T01:18:47-05:00"
+ },
+ {
+  "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "note": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before th",
+  "source": "openai",
+  "name": "OpenAI News",
+  "time": "2026-12-12T01:18:47-05:00"
+ },
+ {
+  "id": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+  "title": "Giving defenders the advantage in the AI transition",
+  "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+  "note": "",
+  "source": "claude-blog",
+  "name": "Claude Blog",
+  "time": "2026-12-12T01:18:47-05:00"
+ }
+]

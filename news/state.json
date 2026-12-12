@@ -46,7 +46,11 @@
    "https://openai.com/business/learn/pr-scans-demo",
    "https://openai.com/index/perplexity-and-intelligence"
   ],
-  "last_new": "2026-12-11"
+  "last_new": "2026-12-11",
+  "alerted": [
+   "https://openai.com/index/introducing-gpt-6-3-astra",
+   "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  ]
  },
  "anthropic": {
   "seen": [
@@ -63,7 +67,8 @@
    "/news/public-benefit-fund",
    "/news/donating-agent-skills-to-the-agentic-ai-foundation"
   ],
-  "last_new": "2026-12-11"
+  "last_new": "2026-12-11",
+  "alerted": []
  },
  "claude-blog": {
   "seen": [
@@ -96,7 +101,10 @@
    "https://claude.com/resources/articles/claude-meetings",
    "https://claude.com/resources/articles/linked-billing-on-claude-platform"
   ],
-  "last_new": "2026-12-11"
+  "last_new": "2026-12-11",
+  "alerted": [
+   "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+  ]
  },
  "claude-dev": {
   "seen": [
@@ -112,7 +120,8 @@
    "/blog/claude-code-in-the-cloud/",
    "/blog/building-effective-agent-automations/"
   ],
-  "last_new": "2026-12-09"
+  "last_new": "2026-12-09",
+  "alerted": []
  },
  "kexue": {
   "seen": [
