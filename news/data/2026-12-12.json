@@ -1,0 +1,877 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T08:21:24-05:00",
+ "feeds": [
+  {
+   "source": "openai",
+   "name": "OpenAI News",
+   "type": "feed",
+   "items": [
+    {
+     "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+     "note": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+     "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+     "note": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before th"
+    }
+   ]
+  },
+  {
+   "source": "claude-blog",
+   "name": "Claude Blog",
+   "type": "feed",
+   "items": [
+    {
+     "id": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+     "title": "Giving defenders the advantage in the AI transition",
+     "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "source": "kexue",
+   "name": "科学空间（苏剑林）",
+   "type": "feed",
+   "items": [
+    {
+     "id": "https://kexue.fm/archives/12048",
+     "title": "Any-Gram：迈向任意阶的统计语言模型",
+     "url": "https://kexue.fm/archives/12048",
+     "note": "这篇文章分享一下这几天捣鼓出来的一个小工具——any-gram。顾名思义，这是用来训练任意阶统计语言模型的工具：只需训练一次，就能随时当作$1$-gram、$6$-gram乃至 $\\infty$..."
+    }
+   ]
+  }
+ ],
+ "rankings": [
+  {
+   "source": "hn",
+   "name": "Hacker News 24 小时最高分",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "50857431",
+     "title": "GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "note": "1534 points",
+     "discuss": {
+      "label": "844 评论",
+      "url": "https://news.ycombinator.com/item?id=50857431"
+     },
+     "score": 1534,
+     "comments": 844,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50854703",
+     "title": "Stop the STOP CSAM Act",
+     "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+     "note": "786 points",
+     "discuss": {
+      "label": "253 评论",
+      "url": "https://news.ycombinator.com/item?id=50854703"
+     },
+     "score": 786,
+     "comments": 253,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50856761",
+     "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+     "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+     "note": "601 points",
+     "discuss": {
+      "label": "364 评论",
+      "url": "https://news.ycombinator.com/item?id=50856761"
+     },
+     "score": 601,
+     "comments": 364,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50855390",
+     "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+     "url": "https://twitter.com/jcenters/status/2131159012800626885",
+     "note": "466 points",
+     "discuss": {
+      "label": "322 评论",
+      "url": "https://news.ycombinator.com/item?id=50855390"
+     },
+     "score": 466,
+     "comments": 322,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50859578",
+     "title": "Portable Markdown – A PDF Alternative",
+     "url": "https://portablemarkdown.com",
+     "note": "456 points",
+     "discuss": {
+      "label": "205 评论",
+      "url": "https://news.ycombinator.com/item?id=50859578"
+     },
+     "score": 456,
+     "comments": 205,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50859326",
+     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "note": "445 points",
+     "discuss": {
+      "label": "205 评论",
+      "url": "https://news.ycombinator.com/item?id=50859326"
+     },
+     "score": 445,
+     "comments": 205,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50858627",
+     "title": "IBM banning communications about HashiCorp incident",
+     "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+     "note": "425 points",
+     "discuss": {
+      "label": "108 评论",
+      "url": "https://news.ycombinator.com/item?id=50858627"
+     },
+     "score": 425,
+     "comments": 108,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50857365",
+     "title": "Jank is being renamed to ClojureNative",
+     "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+     "note": "399 points",
+     "discuss": {
+      "label": "76 评论",
+      "url": "https://news.ycombinator.com/item?id=50857365"
+     },
+     "score": 399,
+     "comments": 76,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50852885",
+     "title": "HashiCorp hasn't updated about the breach since 44 hours",
+     "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+     "note": "395 points",
+     "discuss": {
+      "label": "137 评论",
+      "url": "https://news.ycombinator.com/item?id=50852885"
+     },
+     "score": 395,
+     "comments": 137,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50856029",
+     "title": "UK police are using phone-extraction technology against activists",
+     "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/",
+     "note": "381 points",
+     "discuss": {
+      "label": "284 评论",
+      "url": "https://news.ycombinator.com/item?id=50856029"
+     },
+     "score": 381,
+     "comments": 284,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50859662",
+     "title": "Detecting unreported random number generation in scientific papers",
+     "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+     "note": "370 points",
+     "discuss": {
+      "label": "99 评论",
+      "url": "https://news.ycombinator.com/item?id=50859662"
+     },
+     "score": 370,
+     "comments": 99,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50861500",
+     "title": "How Diplomats See the World",
+     "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+     "note": "346 points",
+     "discuss": {
+      "label": "75 评论",
+      "url": "https://news.ycombinator.com/item?id=50861500"
+     },
+     "score": 346,
+     "comments": 75,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50860580",
+     "title": "Cosmopolitan v5.0",
+     "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+     "note": "330 points",
+     "discuss": {
+      "label": "81 评论",
+      "url": "https://news.ycombinator.com/item?id=50860580"
+     },
+     "score": 330,
+     "comments": 81,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50853931",
+     "title": "Radius",
+     "url": "https://earendil.com/posts/radius/",
+     "note": "299 points",
+     "discuss": {
+      "label": "207 评论",
+      "url": "https://news.ycombinator.com/item?id=50853931"
+     },
+     "score": 299,
+     "comments": 207,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "50863065",
+     "title": "Search smuggling: AI rigs its research to prove its point",
+     "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+     "note": "264 points",
+     "discuss": {
+      "label": "80 评论",
+      "url": "https://news.ycombinator.com/item?id=50863065"
+     },
+     "score": 264,
+     "comments": 80,
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    }
+   ],
+   "fetched": "2026-12-12T08:21:24-05:00",
+   "history": true
+  },
+  {
+   "source": "github-trending",
+   "name": "GitHub Trending（今日）",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "mksglu/context-mode",
+     "title": "mksglu/context-mode",
+     "url": "https://github.com/mksglu/context-mode",
+     "note": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.  (JavaScript · +1,273⭐ 今日)",
+     "stars": 1273,
+     "lang": "JavaScript",
+     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-09"
+    },
+    {
+     "id": "zed-industries/gpui",
+     "title": "zed-industries/gpui",
+     "url": "https://github.com/zed-industries/gpui",
+     "note": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀  (Rust · +648⭐ 今日)",
+     "stars": 648,
+     "lang": "Rust",
+     "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "langbot-app/LangBot",
+     "title": "langbot-app/LangBot",
+     "url": "https://github.com/langbot-app/LangBot",
+     "note": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica  (Python · +926⭐ 今日)",
+     "stars": 926,
+     "lang": "Python",
+     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+     "mark": "streak",
+     "streak": 4,
+     "firstSeen": "2026-12-09"
+    },
+    {
+     "id": "BaaRai/ARTEX",
+     "title": "BaaRai/ARTEX",
+     "url": "https://github.com/BaaRai/ARTEX",
+     "note": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.  (Go · +1,501⭐ 今日)",
+     "stars": 1501,
+     "lang": "Go",
+     "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+     "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+     "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+     "note": "Lua · +108⭐ 今日",
+     "stars": 108,
+     "lang": "Lua",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "cloudflare/security-audit-skill",
+     "title": "cloudflare/security-audit-skill",
+     "url": "https://github.com/cloudflare/security-audit-skill",
+     "note": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings  (JavaScript · +1,418⭐ 今日)",
+     "stars": 1418,
+     "lang": "JavaScript",
+     "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "koala73/worldmonitor",
+     "title": "koala73/worldmonitor",
+     "url": "https://github.com/koala73/worldmonitor",
+     "note": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.  (TypeScript · +608⭐ 今日)",
+     "stars": 608,
+     "lang": "TypeScript",
+     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "CopilotKit/OpenBot",
+     "title": "CopilotKit/OpenBot",
+     "url": "https://github.com/CopilotKit/OpenBot",
+     "note": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.  (TypeScript · +223⭐ 今日)",
+     "stars": 223,
+     "lang": "TypeScript",
+     "desc": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "NousResearch/hermes-agent",
+     "title": "NousResearch/hermes-agent",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "note": "The agent that grows with you  (Python · +336⭐ 今日)",
+     "stars": 336,
+     "lang": "Python",
+     "desc": "The agent that grows with you",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "DietrichGebert/ponytail",
+     "title": "DietrichGebert/ponytail",
+     "url": "https://github.com/DietrichGebert/ponytail",
+     "note": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.  (JavaScript · +1,110⭐ 今日)",
+     "stars": 1110,
+     "lang": "JavaScript",
+     "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "weave-os/router",
+     "title": "weave-os/router",
+     "url": "https://github.com/weave-os/router",
+     "note": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.  (Go · +293⭐ 今日)",
+     "stars": 293,
+     "lang": "Go",
+     "desc": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "twobirdsfly/Hentai-Park",
+     "title": "twobirdsfly/Hentai-Park",
+     "url": "https://github.com/twobirdsfly/Hentai-Park",
+     "note": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls  (TypeScript · +1,638⭐ 今日)",
+     "stars": 1638,
+     "lang": "TypeScript",
+     "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    }
+   ],
+   "fetched": "2026-12-12T08:21:24-05:00",
+   "history": true
+  },
+  {
+   "source": "linuxdo",
+   "name": "LINUX DO 今日热门",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "https://linux.do/t/topic/3346176",
+     "title": "关于6.3astra",
+     "url": "https://linux.do/t/topic/3346176",
+     "note": "看佬们都很兴奋，预测一手， 现在满血满智，大家纷纷订阅，1～2天后astra降智降速，又骂声不断 o/再出一手6.3sol，跟astra能力相同价格更便宜，大家又开始夸，再过几天sol降智降速，大家继续寻找gemini，claude安慰 周而复始，直到6.4astra出现，继续循环 47 个帖子 - 39 位参与者 阅",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3346325",
+     "title": "6.3Astra初体验：有点震惊瘫坐了",
+     "url": "https://linux.do/t/topic/3346325",
+     "note": "省流版：降低了6.2模型过于离谱的防御性，增强了严谨性和审美。总的来说既能听懂人话也能说人话了，回到了GPT旗舰模型应该有的水平。另外马上重置了，速蹬。 野榜测试结果如下 大概信息如下： theo给的评价也还不错，依稀记得上次6.2发布，他写了个长文控诉6.2有多失败。 话不多说，先上鹈鹕，提示词如下： 用Canvas",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3348715",
+     "title": "谁要muse账号",
+     "url": "https://linux.do/t/topic/3348715",
+     "note": "现场注册个送你，上班无聊了，给我点个赞啥的 67 个帖子 - 55 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3346614",
+     "title": "【皮皮智绘】生图公益站/支持NSFW/支持API/支持青春版/支持Grok模型",
+     "url": "https://linux.do/t/topic/3346614",
+     "note": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3345525",
+     "title": "被封过号的iPhone还能注册Claude吗？Claude iOS版本逆向分析",
+     "url": "https://linux.do/t/topic/3345525",
+     "note": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 ",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3345867",
+     "title": "Neon是严党，Astra是清流，我是嘉靖！！",
+     "url": "https://linux.do/t/topic/3345867",
+     "note": "200刀的Gemini加200刀的GPT。我已经把这俩模型彻底玩明白了。 Neo是严党，Astra是清流。严党谄媚，但是能把事干成不择手段。清流呢，一天天的就是跟我上奏折这不让我干，那限制我搞程序正义，给我整一些大词不说人话，但学术水平确实比较高。所以我现在都是玩嘉靖的帝王心术，有事只找严党，严党出完计划之后，再让清流",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3346777",
+     "title": "100多天刷了2万多帖，我这是把L站当朋友圈了？",
+     "url": "https://linux.do/t/topic/3346777",
+     "note": "刚才看了一下自己的数据，吓一跳。 最近100多天，竟然刷了20000多帖，平均一天200帖。 按一帖30秒算，就是166个小时，相当于整整一周没睡觉，光在逛论坛了。 本来只是上来薅薅羊毛、看看AI工具，结果越刷越上头： 早上醒了刷一下，睡前再刷一下，看到福利帖手比脑子快， 看到吵架帖又忍不住把楼爬完。 收获肯定是有的，",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3346455",
+     "title": "鹈鹕骑车（Astra 6.2 VS 6.3)：从淡雅绘本风转向明快现代矢量风",
+     "url": "https://linux.do/t/topic/3346455",
+     "note": "看到今天新出了6.3赶紧试下鹈鹕测试，果然和我之前用6.2画的不一样了。 视觉层次与主体突出度更强，更有叙事感和细节，多了海景和头盔细节，画面更抓眼，耗时减半！ GPT 6.2 Astra xhigh: GPT 6.3 Astra xhigh: 21 个帖子 - 20 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3347881",
+     "title": "3D 建模与图形渲染的新巅峰(GPT‑6.3 Astra)",
+     "url": "https://linux.do/t/topic/3347881",
+     "note": "本来只是想测一下 GPT‑6.3 Astra 的审美，没想到，最后真被它做出来的东西震到了。 我给它出的题是：做一幅能走进去的油画。 技术上用了 Three.js 和 WebGL2，场景、材质和笔触效果是手搓 pigment.kakacoding.me PIGMENT · 颜料宇宙 PIGMENT · 颜料宇宙。八幅画",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3349216",
+     "title": "GPT-6.3 Astra 一小时纯代码手搓动漫场景，附项目源码",
+     "url": "https://linux.do/t/topic/3349216",
+     "note": "提示词也是许愿式： 用代码制作一个1分钟的视频，新海诚动漫风格，清新春天蓝天白云，场景开阔，富有诗意，体现质感，给人舒适祥和之感。 Max推理强度 视频： https://i.yourimageshare.com/kvNfRdvYC2.mp4 直接看图： 场景工程文件夹： 这波要眩晕瘫坐了 项目源码，有兴趣的佬友可以看",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3345708",
+     "title": "大半夜逛论坛，一抬头发现自己飞升三级",
+     "url": "https://linux.do/t/topic/3345708",
+     "note": "本来睡前准备随便刷两眼就关网页的，结果一看状态，好家伙，三级成了,说是凌晨四点升级。 这段时间每天雷打不动上来打卡逛一圈，已经养成肌肉记忆了。一边看着各位大佬整活、分享各种奇奇怪怪但又很有用的项目，一边默默点个赞收藏吃灰，不知不觉阅读量和天数就达标了。 也没啥好送的，先给各位佬友磕一个感谢平时给的赞（顺便保佑我以后别一",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3345369",
+     "title": "gemini 一折促销3个月，99一年的会员",
+     "url": "https://linux.do/t/topic/3345369",
+     "note": "Gemini ios 一折促销优惠，直接上图，直接干。还有一年99刀的会员。两个小号全部土区一折，大号土区没优惠，转到美区就是一折+99刀一年。 无需任何操作，直接登录看有没有资格。礼品卡直接付 127 个帖子 - 87 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3344860",
+     "title": "每个孩子都拥有不被伤害的权利：聊聊校园里的“微型霸凌”",
+     "url": "https://linux.do/t/topic/3344860",
+     "note": "先讲背景：儿子今年七岁，九月时候刚上的一年级。 今天周五，下班时挺开心其实，又到了每周两次的“爸爸时间”，周五周六晚上的时候会陪着儿子玩玩他喜欢的植物大战僵尸，或者是三国杀，在晚上吃饭前的时候忽然发现孩子手指关节有很多小伤口，在连续追问下，孩子才说明是班长用尺子打的，原因是在上音乐课时，语文课本没有按要求放在桌面的左上",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3349419",
+     "title": "失业了找不到工作，能干点什么",
+     "url": "https://linux.do/t/topic/3349419",
+     "note": "已经失业好几个月了，刚开始很爽，现在整个人精神上非常疲惫，不是我不想工作，而是根本没有工作机会。。。 二编 好哥哥们，你们不要搞我啊 我正经发的 61 个帖子 - 54 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://linux.do/t/topic/3347514",
+     "title": "说个暴论，没几天论坛一定会有一堆说gpt 6.3降智",
+     "url": "https://linux.do/t/topic/3347514",
+     "note": "我很确信没几天，保证一堆说gpt 6.3降智，路由到luna，额度缩水的，今天吹多强，之后就能骂多壮烈 42 个帖子 - 37 位参与者 阅读完整话题",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    }
+   ],
+   "fetched": "2026-12-12T08:21:24-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-models",
+   "name": "Hugging Face 热门模型",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "title": "Qwen/Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "note": "image-text-to-text · ❤ 8744",
+     "likes": 8744,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 9,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "note": "image-text-to-text · ❤ 1847",
+     "likes": 1847,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 6,
+     "firstSeen": "2026-12-07"
+    },
+    {
+     "id": "unsloth/Qwen4-35B-A3B-GGUF",
+     "title": "unsloth/Qwen4-35B-A3B-GGUF",
+     "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+     "note": "image-text-to-text · ❤ 3519",
+     "likes": 3519,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 9,
+     "firstSeen": "2026-12-04"
+    },
+    {
+     "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+     "note": "image-text-to-text · ❤ 3173",
+     "likes": 3173,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 7,
+     "firstSeen": "2026-12-06"
+    },
+    {
+     "id": "ideogram-ai/Ideogram-4.6-dev",
+     "title": "ideogram-ai/Ideogram-4.6-dev",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+     "note": "image-to-image · ❤ 867",
+     "likes": 867,
+     "tag": "image-to-image",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "CohereLabs/cohere-transcribe-2.0",
+     "title": "CohereLabs/cohere-transcribe-2.0",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "note": "automatic-speech-recognition · ❤ 895",
+     "likes": 895,
+     "tag": "automatic-speech-recognition",
+     "mark": "streak",
+     "streak": 5,
+     "firstSeen": "2026-12-08"
+    },
+    {
+     "id": "baidu/Unlimited-SVG",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "note": "image-text-to-text · ❤ 3183",
+     "likes": 3183,
+     "tag": "image-text-to-text",
+     "mark": "streak",
+     "streak": 12,
+     "firstSeen": "2026-12-01"
+    },
+    {
+     "id": "Nanbeige/Nanbeige4.3-3B",
+     "title": "Nanbeige/Nanbeige4.3-3B",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "note": "text-generation · ❤ 1173",
+     "likes": 1173,
+     "tag": "text-generation",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+     "note": "image-to-image · ❤ 666",
+     "likes": 666,
+     "tag": "image-to-image",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "Amazon-FMR/Ergo",
+     "title": "Amazon-FMR/Ergo",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "note": "text-generation · ❤ 3070",
+     "likes": 3070,
+     "tag": "text-generation",
+     "mark": "streak",
+     "streak": 11,
+     "firstSeen": "2026-12-02"
+    }
+   ],
+   "fetched": "2026-12-12T08:21:24-05:00",
+   "history": true
+  },
+  {
+   "source": "hf-spaces",
+   "name": "Hugging Face 热门 Spaces",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "harness-hub/harness-leaderboard",
+     "title": "harness-hub/harness-leaderboard",
+     "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+     "note": "docker · ❤ 786",
+     "likes": 786,
+     "tag": "docker",
+     "mark": "streak",
+     "streak": 5,
+     "firstSeen": "2026-12-08"
+    },
+    {
+     "id": "hf-Asdqqq/wan2-2-i2v-v3",
+     "title": "hf-Asdqqq/wan2-2-i2v-v3",
+     "url": "https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3",
+     "note": "gradio · ❤ 265",
+     "likes": 265,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 3,
+     "firstSeen": "2026-12-10"
+    },
+    {
+     "id": "baidu/Unlimited-SVG",
+     "title": "baidu/Unlimited-SVG",
+     "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+     "note": "gradio · ❤ 302",
+     "likes": 302,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 11,
+     "firstSeen": "2026-12-02"
+    },
+    {
+     "id": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+     "note": "gradio · ❤ 431",
+     "likes": 431,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 14,
+     "firstSeen": "2026-11-29"
+    },
+    {
+     "id": "CohereLabs/cohere-transcribe-2.0",
+     "title": "CohereLabs/cohere-transcribe-2.0",
+     "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0",
+     "note": "gradio · ❤ 135",
+     "likes": 135,
+     "tag": "gradio",
+     "mark": "streak",
+     "streak": 2,
+     "firstSeen": "2026-12-11"
+    },
+    {
+     "id": "hugging-apps/bfs-best-face-swap",
+     "title": "hugging-apps/bfs-best-face-swap",
+     "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+     "note": "gradio · ❤ 1287",
+     "likes": 1287,
+     "tag": "gradio",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    }
+   ],
+   "fetched": "2026-12-12T08:21:24-05:00",
+   "history": true
+  },
+  {
+   "source": "producthunt",
+   "name": "Product Hunt",
+   "type": "ranking",
+   "items": [
+    {
+     "id": "https://www.producthunt.com/products/screenfit",
+     "title": "ScreenFit",
+     "url": "https://www.producthunt.com/products/screenfit",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/pocket-clear-2",
+     "title": "Pocket Clear",
+     "url": "https://www.producthunt.com/products/pocket-clear-2",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/echoes-4",
+     "title": "Echoes",
+     "url": "https://www.producthunt.com/products/echoes-4",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/openai",
+     "title": "GPT-6.3 Astra",
+     "url": "https://www.producthunt.com/products/openai",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/soloriff",
+     "title": "SoloRiff",
+     "url": "https://www.producthunt.com/products/soloriff",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/tickabee",
+     "title": "Tickabee",
+     "url": "https://www.producthunt.com/products/tickabee",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/sonura",
+     "title": "Sonura 1.0",
+     "url": "https://www.producthunt.com/products/sonura",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/wenya",
+     "title": "Wenya",
+     "url": "https://www.producthunt.com/products/wenya",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/amazon-trainium3sr",
+     "title": "Amazon Trainium3SR",
+     "url": "https://www.producthunt.com/products/amazon-trainium3sr",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    },
+    {
+     "id": "https://www.producthunt.com/products/horin",
+     "title": "horin",
+     "url": "https://www.producthunt.com/products/horin",
+     "note": "",
+     "mark": "new",
+     "streak": 1,
+     "firstSeen": "2026-12-12"
+    }
+   ],
+   "fetched": "2026-12-12T08:21:24-05:00",
+   "history": true
+  }
+ ],
+ "status": []
+}

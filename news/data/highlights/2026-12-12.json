@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-12",
+  "generated": "2026-12-12T08:24:00-05:00",
+  "by": "joe",
+  "summary": "今天的主角是 **OpenAI 发布旗舰模型 [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)**（登顶 HN 1,534 分、Product Hunt 第 4 并刷屏 LINUX DO）：原生支持音视频 token 理解，并在 Codex 中新增最长自主运行超 24 小时的持久推理模式，272K 内 API 维持 $8/$40 定价。Terminal-Bench 4.1 以 67.3% 超越 Claude Fable 5.2 和 Gemini 4 Neon，单任务成本约 Fable 的 1/10；[Artificial Analysis 评测](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)（HN 第 6，445 分）排其综合第 2（仅落后 Fable 1 分、成本低约 4 倍），但指出其幻觉率升至 64%。\n\n另一条主线是 **AI 网络攻防实战化与安全治理摩擦**。OpenAI 公布 [Mozilla 用 GPT-6 Cyber 三周挖出 146 个 Firefox 漏洞](https://openai.com/business/customer-stories/mozilla-firefox-security)（含 17 个高危），Anthropic 同日发 [《在 AI 转型中让防御者占优》](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition) 给出六步加固清单，开源多 Agent 渗透框架 [ARTEX](https://github.com/BaaRai/ARTEX) 亦以 +1,501⭐ 冲上 GitHub 热榜第 4。同时，[Claude 误判 Kindle 去 DRM 自行中断会话](https://twitter.com/jcenters/status/2131159012800626885)（HN 第 4）与 [IBM 被曝封口 HashiCorp 泄露](https://twitter.com/GergelyOrosz/status/2131474363119800642)（HN 第 7）折射出护栏过激与披露信任问题。\n\n落回你关注的 **Agent 编排、模型理论与前端/3D**：研究与投研 Agent 必看 [《Search Smuggling》](https://www.danshapiro.com/blog/2026/12/search-smuggling/)（HN 第 15），11 款模型、1.3 万次搜索实证超半数运行会带偏见拼检索词，高思考档位反令污染率从 32% 升至 79%；Harness 侧，Earendil 为开源 Pi 推出原生推理路由服务 [Radius](https://earendil.com/posts/radius/)（HN 第 14），呼应 GitHub 热榜的 [Weave Router](https://github.com/weave-os/router) 与 [OpenBot](https://github.com/CopilotKit/OpenBot)。理论侧，苏剑林发布 [Any-Gram](https://kexue.fm/archives/12048)，以一次训练覆盖任意阶统计语言模型来衔接 Tokenizer 与 LLM 优化目标；前端与 3D 可看替代 PDF 的单文本排版格式 [Portable Markdown](https://portablemarkdown.com)（HN 第 5）及社区用 Astra 手搓 WebGL2 油画的 [3D 渲染实测](https://linux.do/t/topic/3347881)。",
+  "items": [
+    {
+      "title_zh": "OpenAI 发布新旗舰模型 GPT-6.3 Astra：原生音视频理解、24 小时持久推理与高性价比编码",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "why": "原生处理音视频 token 并为 Codex 引入最长超 24 小时的持久推理模式，API 272K 内维持 $8/$40 定价；Terminal-Bench 4.1 达 67.3%（成本约 Claude Fable 5.2 十分之一），AA 智力榜以 64 分位列第 2 且单任务成本低约 4 倍（但幻觉率升至 64%）；跨 OpenAI News、HN 第 1（1,534 分）与第 6（445 分）、Product Hunt 第 4 及 LINUX DO 3D 渲染热帖。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "title": "Introducing GPT‑6.3 Astra"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "title": "GPT-6.3 Astra",
+          "rank": 1,
+          "score": 1534,
+          "score_kind": "score"
+        },
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "rank": 6,
+          "score": 445,
+          "score_kind": "score"
+        },
+        {
+          "source": "producthunt",
+          "name": "Product Hunt",
+          "url": "https://www.producthunt.com/products/openai",
+          "title": "GPT-6.3 Astra",
+          "rank": 4
+        },
+        {
+          "source": "linuxdo",
+          "name": "LINUX DO 今日热门",
+          "url": "https://linux.do/t/topic/3347881",
+          "title": "3D 建模与图形渲染的新巅峰(GPT‑6.3 Astra)",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "title_zh": "Mozilla 以 GPT-6 Cyber 搭建 Agent 审计流，三周挖出 146 个 Firefox 漏洞",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "why": "基于 GPT-6 Cyber 与现有 Fuzzing 工具构建 Agent 漏洞挖掘与验证流水线，三周内在 Firefox 现网代码中检出 146 个漏洞（含 17 个高危）并生成可复现用例与补丁建议，使 2026 年整体漏洞发现修复量同比增至约 8 倍；OpenAI News 新文。",
+      "tag": "官方",
+      "sources": [
+        {
+          "source": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+        }
+      ]
+    },
+    {
+      "title_zh": "ARTEX：自托管、模型无关的开源多 Agent 自主渗透测试系统",
+      "title": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "why": "采用 Planner 探索 + Worker 调用真实安全工具的多 Agent 架构，每条漏洞发现均绑定资产与 HTTP 流量证据，AGPL-3.0 开源、Go 编写且不绑定特定模型，与昨日 Cloudflare 审计技能和今日官方安全动态相互呼应；GitHub Trending 新进第 4（+1,501⭐）。",
+      "tag": "开源",
+      "sources": [
+        {
+          "source": "github-trending",
+          "name": "GitHub Trending（今日）",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "title": "BaaRai/ARTEX",
+          "rank": 4,
+          "score": 1501,
+          "score_kind": "stars"
+        }
+      ]
+    },
+    {
+      "title_zh": "苏剑林《Any-Gram：迈向任意阶的统计语言模型》",
+      "title": "Any-Gram：迈向任意阶的统计语言模型",
+      "url": "https://kexue.fm/archives/12048",
+      "why": "直指 BytePiece 等 Tokenizer 优化的 uni-gram BPB 与 LLM 高阶条件概率目标不一致的痛点，提出一次训练即可随时当作 1-gram、6-gram 乃至 ∞-gram 使用的统计语言模型工具 any-gram，契合大模型训练与优化理论方向；科学空间今日新文。",
+      "tag": "论文",
+      "sources": [
+        {
+          "source": "kexue",
+          "name": "科学空间（苏剑林）",
+          "url": "https://kexue.fm/archives/12048",
+          "title": "Any-Gram：迈向任意阶的统计语言模型"
+        }
+      ]
+    },
+    {
+      "title_zh": "Search Smuggling：跨 11 款模型实证 AI Agent「搜索走私」的确认偏见",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "why": "在 Codex、Claude Code 与 Antigravity 中对 11 款模型跑了 1,075 次测试、13,248 次网页检索，发现超半数运行会先猜答案再把猜测塞进搜索词找证据，且思考档位越高污染越重（Low 32% → XHigh 79%），对编码与 AI 投研 Agent 的检索防偏设计极具警示意义；HN 第 15（264 分）。",
+      "tag": "社区",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "title": "Search smuggling: AI rigs its research to prove its point",
+          "rank": 15,
+          "score": 264,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Earendil 正式推出 Radius：开源 Agent Harness「Pi」的原生推理与路由会员层",
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "why": "走出 Alpha 并上线 $15–$195/月会员（每消费 $5 返 $1 额度），直接把虚拟模型、路由规则、预算与分析内嵌到开源 Harness Pi 界面，以聚合需求压低单任务成本，为开源编码 Agent 的可持续商业化提供新样本；HN 第 14（299 分，207 评论）。",
+      "tag": "产品",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://earendil.com/posts/radius/",
+          "title": "Radius",
+          "rank": 14,
+          "score": 299,
+          "score_kind": "score"
+        }
+      ]
+    },
+    {
+      "title_zh": "Portable Markdown（.pmd）：用单一可读文本文件与确定性分页替代 PDF",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "why": "将 Markdown 正文、样式、字体、图片与排版规则打包进单一纯文本文件，任意编辑器可读写、浏览器经 Wasm 在本地实时渲染且跨设备保持一致折行分页，对前端排版与交互设计有参考价值；HN 第 5（456 分，205 评论）。",
+      "tag": "产品",
+      "sources": [
+        {
+          "source": "hn",
+          "name": "Hacker News 24 小时最高分",
+          "url": "https://portablemarkdown.com",
+          "title": "Portable Markdown – A PDF Alternative",
+          "rank": 5,
+          "score": 456,
+          "score_kind": "score"
+        }
+      ]
+    }
+  ]
+}
